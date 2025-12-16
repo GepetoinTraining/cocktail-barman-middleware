@@ -1,0 +1,677 @@
+[
+  {
+    "id": "tom-collins",
+    "name": "Tom Collins",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1876,
+      "place": "New York, USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "The lemonade for adults. Crisp, botanical, and effervescent.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "collins", "refreshing", "summer"]
+  },
+  {
+    "id": "vodka-collins",
+    "name": "Vodka Collins",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "A Tom Collins with vodka. Clean, tart, and refreshing.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "collins"]
+  },
+  {
+    "id": "john-collins",
+    "name": "John Collins",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1860,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "Often confused with the Tom Collins. Historically used Genever or Bourbon, but modernly synonymous with Gin.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "gin", "collins", "iba-unforgettable"]
+  },
+  {
+    "id": "whiskey-collins",
+    "name": "Whiskey Collins",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "A sparkling Whiskey Sour served tall.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "collins"]
+  },
+  {
+    "id": "french-75",
+    "name": "French 75",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1915,
+      "place": "Paris, France",
+      "creator": "Harry MacElhone"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sparkling-wine", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "Named after the 75mm field gun. It hits with precision and power.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.4,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "sparkling", "iba-contemporary"]
+  },
+  {
+    "id": "french-76",
+    "name": "French 76",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sparkling-wine", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "The vodka variation of the French 75. Lighter and more citrus-forward.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "vodka", "sparkling"]
+  },
+  {
+    "id": "gin-fizz",
+    "name": "Gin Fizz",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1887,
+      "place": "New Orleans, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Similar to the Collins but shaken harder and served without ice for a foamy head.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "fizz", "iba-unforgettable"]
+  },
+  {
+    "id": "sloe-gin-fizz",
+    "name": "Sloe Gin Fizz",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1898
+    },
+    "spec": [
+      { "ingredientId": "gin-sloe", "amount": 45, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-wedge",
+    "description": "A tart, berry-forward fizz. The split base with London Dry adds structure.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "gin", "fizz", "fruity"]
+  },
+  {
+    "id": "ramos-gin-fizz",
+    "name": "Ramos Gin Fizz",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1888,
+      "place": "New Orleans, USA",
+      "creator": "Henry C. Ramos"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 30, "unit": "ml" },
+      { "ingredientId": "orange-flower-water", "amount": 3, "unit": "dash" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "The Mount Everest of shaking. A soufflé in a glass, requiring a 12-minute shake.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.0,
+      "floral": 0.6
+    },
+    "tags": ["classic", "gin", "fizz", "creamy", "floral", "iba-unforgettable", "unlisted-ingredient"]
+  },
+  {
+    "id": "silver-fizz",
+    "name": "Silver Fizz",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A Gin Fizz with egg white. Silky texture and a frothy top.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "fizz", "egg-white"]
+  },
+  {
+    "id": "golden-fizz",
+    "name": "Golden Fizz",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-yolk", "amount": 1, "unit": "whole" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Uses the yolk instead of the white. Richer, savory, and golden in color.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.6,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "fizz", "egg-yolk"]
+  },
+  {
+    "id": "royal-fizz",
+    "name": "Royal Fizz",
+    "template": "collins",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Uses the whole egg. The richest of the fizz family.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.4,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.7,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "fizz", "whole-egg"]
+  },
+  {
+    "id": "chicago-fizz",
+    "name": "Chicago Fizz",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "place": "Chicago, USA"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "port-ruby", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A dark, rich fizz with rum and port. Complex and velvety.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.4,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "fizz", "wine-cocktail"]
+  },
+  {
+    "id": "mojito",
+    "name": "Mojito",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "Cuba's national highball. Rum, mint, lime, and soda. Muddled perfection.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.7,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "rum", "collins", "herbal", "cuban", "iba-contemporary"]
+  },
+  {
+    "id": "caipirinha",
+    "name": "Caipirinha",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "place": "Brazil"
+    },
+    "spec": [
+      { "ingredientId": "cachaça", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sugar-white", "amount": 2, "unit": "spoon" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Brazil's national drink. Cachaça, sugar, and muddled lime. Rustic and grassy.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cachaça", "sour", "brazilian", "iba-contemporary"]
+  },
+  {
+    "id": "caipiroska",
+    "name": "Caipiroska",
+    "template": "sour",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sugar-white", "amount": 2, "unit": "spoon" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "A Caipirinha made with vodka. Cleaner and less funky than the original.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "sour", "brazilian-variant", "iba-contemporary"]
+  },
+  {
+    "id": "batida",
+    "name": "Batida de Coco",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "place": "Brazil"
+    },
+    "spec": [
+      { "ingredientId": "cachaça", "amount": 45, "unit": "ml" },
+      { "ingredientId": "coconut-milk", "amount": 45, "unit": "ml" },
+      { "ingredientId": "condensed-milk", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "nutmeg",
+    "description": "A Brazilian milkshake for adults. Creamy, sweet, and spiked with cane spirit.",
+    "flavorProfile": {
+      "sweet": 0.8,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.4,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cachaça", "creamy", "brazilian", "unlisted-ingredient"]
+  },
+  {
+    "id": "gin-rickey",
+    "name": "Gin Rickey",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1883,
+      "place": "Washington D.C., USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "A sugar-free highball. Bone dry and incredibly refreshing.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.6,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "highball", "dry", "sugar-free"]
+  },
+  {
+    "id": "vodka-rickey",
+    "name": "Vodka Rickey",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Vodka, lime, and soda. The cleanest highball.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "dry", "sugar-free"]
+  }
+]

@@ -1,0 +1,625 @@
+[
+  {
+    "id": "negroni",
+    "name": "Negroni",
+    "template": "negroni",
+    "category": "classic",
+    "origin": {
+      "year": 1919,
+      "place": "Florence, Italy",
+      "creator": "Count Camillo Negroni"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Equal parts bitter, sweet, and botanical. The aperitivo that conquered the world.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.8,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.3,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "negroni", "bitter", "italian", "iba-unforgettable"]
+  },
+  {
+    "id": "boulevardier",
+    "name": "Boulevardier",
+    "template": "negroni",
+    "category": "classic",
+    "origin": {
+      "year": 1927,
+      "place": "Paris, France",
+      "creator": "Erskine Gwynne"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "A Negroni with whiskey. Richer, darker, and warmer than its gin cousin.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.7,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "negroni", "bitter", "iba-unforgettable"]
+  },
+  {
+    "id": "old-pal",
+    "name": "Old Pal",
+    "template": "negroni",
+    "category": "classic",
+    "origin": {
+      "year": 1922,
+      "place": "Paris, France",
+      "creator": "Harry MacElhone"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The Boulevardier's drier, spicier sibling. Uses dry vermouth and rye.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.8,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.5,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "negroni", "bitter", "dry"]
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1860,
+      "place": "Milan, Italy",
+      "creator": "Gaspare Campari"
+    },
+    "spec": [
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "The father of the Negroni. A perfect low-ABV aperitivo.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.1,
+      "bitter": 0.6,
+      "boozy": 0.2,
+      "botanical": 0.3,
+      "citrus": 0.3,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "low-abv", "negroni", "bitter", "italian", "iba-unforgettable"]
+  },
+  {
+    "id": "negroni-sbagliato",
+    "name": "Negroni Sbagliato",
+    "template": "negroni",
+    "category": "classic",
+    "origin": {
+      "year": 1972,
+      "place": "Milan, Italy",
+      "creator": "Mirko Stocchetto"
+    },
+    "spec": [
+      { "ingredientId": "sparkling-wine", "amount": 60, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "orange-peel",
+    "description": "A 'mistaken' Negroni with prosecco instead of gin. Bubbles make it lighter and more festive.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.5,
+      "boozy": 0.3,
+      "botanical": 0.2,
+      "citrus": 0.3,
+      "fruity": 0.4,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "sparkling", "negroni", "bitter", "italian", "low-abv"]
+  },
+  {
+    "id": "white-negroni",
+    "name": "White Negroni",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2001,
+      "place": "Bordeaux, France",
+      "creator": "Wayne Collins"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lillet-blanc", "amount": 30, "unit": "ml" },
+      { "ingredientId": "suze", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "grapefruit-peel",
+    "description": "A gentian-forward riff. Earthy, yellow, and deeply herbal.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.8,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.9,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["modern", "gin", "negroni", "bitter", "herbal"]
+  },
+  {
+    "id": "mezcal-negroni",
+    "name": "Mezcal Negroni",
+    "template": "negroni",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "mezcal", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Smoke meets bitter. A natural evolution that many prefer to the original.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.7,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.2,
+      "smoky": 0.8,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "mezcal", "negroni", "smoky", "bitter"]
+  },
+  {
+    "id": "kingston-negroni",
+    "name": "Kingston Negroni",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2009,
+      "place": "New York, USA",
+      "creator": "Joaquin Simo"
+    },
+    "spec": [
+      { "ingredientId": "rum-jamaican", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "High-ester Jamaican rum holds its own against Campari. Funky and tropical.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.7,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.5,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "rum", "negroni", "bitter", "funky"]
+  },
+  {
+    "id": "unusual-negroni",
+    "name": "Unusual Negroni",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "creator": "Charlotte Voisey"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "aperol", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lillet-blanc", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "A lighter, brighter Negroni variant using Aperol and Lillet.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.1,
+      "bitter": 0.4,
+      "boozy": 0.4,
+      "botanical": 0.5,
+      "citrus": 0.5,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "gin", "negroni", "lighter"]
+  },
+  {
+    "id": "contessa",
+    "name": "Contessa",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2007,
+      "place": "Boston, USA",
+      "creator": "John Gertsen"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "aperol", "amount": 30, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "A lighter, fresher take on the Negroni template. Less bitter, more citrus.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.1,
+      "bitter": 0.3,
+      "boozy": 0.4,
+      "botanical": 0.6,
+      "citrus": 0.6,
+      "fruity": 0.2,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "gin", "negroni", "lighter"]
+  },
+  {
+    "id": "agavoni",
+    "name": "Agavoni",
+    "template": "negroni",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "grapefruit-peel",
+    "description": "A Tequila Negroni with a touch of bitters to bridge the gap.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.7,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "tequila", "negroni", "bitter"]
+  },
+  {
+    "id": "cardinale",
+    "name": "Cardinale",
+    "template": "negroni",
+    "category": "classic",
+    "origin": {
+      "year": 1950,
+      "place": "Rome, Italy"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A Negroni with dry vermouth. Crisper, lighter, and more gin-forward.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.8,
+      "boozy": 0.5,
+      "botanical": 0.7,
+      "citrus": 0.3,
+      "fruity": 0.0,
+      "herbal": 0.5,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "negroni", "dry", "italian"]
+  },
+  {
+    "id": "rosita",
+    "name": "Rosita",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "creator": "Gary Regan"
+    },
+    "spec": [
+      { "ingredientId": "tequila-reposado", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "A complex tequila Negroni splitting the vermouth base. Layered and earthy.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.6,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.3,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "tequila", "negroni", "complex"]
+  },
+  {
+    "id": "siesta",
+    "name": "Siesta",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2006,
+      "place": "New York, USA",
+      "creator": "Katie Stipe"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "grapefruit-peel",
+    "description": "A Hemingway Daiquiri meets a Margarita meets Campari. Bitter, sour, and refreshing.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.4,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "tequila", "sour", "bitter", "fruity"]
+  },
+  {
+    "id": "left-hand",
+    "name": "Left Hand",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2008,
+      "place": "New York, USA",
+      "creator": "Sam Ross"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chocolate-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A Boulevardier with chocolate bitters. Richer and darker.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.6,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.1,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "negroni", "bitter", "chocolate"]
+  },
+  {
+    "id": "right-hand",
+    "name": "Right Hand",
+    "template": "negroni",
+    "category": "modern",
+    "origin": {
+      "year": 2011,
+      "creator": "Michael McIlroy"
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chocolate-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "The rum counterpart to the Left Hand. Aged rum and chocolate are a natural pair.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.6,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.3,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.1,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["modern", "rum", "negroni", "bitter", "chocolate"]
+  },
+  {
+    "id": "enzoni",
+    "name": "Enzoni",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2003,
+      "place": "New York, USA",
+      "creator": "Vincenzo Errico"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grape-red", "amount": 5, "unit": "piece" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "grape-red",
+    "description": "A Negroni Sour with muddled grapes. Fruity, bitter, and tart.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.6,
+      "bitter": 0.4,
+      "boozy": 0.3,
+      "botanical": 0.4,
+      "citrus": 0.5,
+      "fruity": 0.6,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "gin", "sour", "bitter", "fruity", "unlisted-ingredient"]
+  }
+]

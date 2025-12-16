@@ -1,0 +1,539 @@
+[
+  {
+    "id": "old-fashioned-bourbon",
+    "name": "Old Fashioned (Bourbon)",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1880,
+      "place": "Louisville, USA",
+      "creator": "Pendennis Club"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "The definition of a cocktail. Whiskey, sugar, bitters, water. Rich and timeless.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "iba-unforgettable"]
+  },
+  {
+    "id": "old-fashioned-rye",
+    "name": "Old Fashioned (Rye)",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1806,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "Spicier and leaner than the bourbon version. The pre-prohibition standard.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.5,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "dry"]
+  },
+  {
+    "id": "sazerac",
+    "name": "Sazerac",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1850,
+      "place": "New Orleans, USA",
+      "creator": "Antoine Peychaud"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "peychauds-bitters", "amount": 4, "unit": "dash" },
+      { "ingredientId": "absinthe", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "New Orleans in a glass. Rye and bitters in an absinthe-rinsed tumbler.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.8,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.4,
+      "spicy": 0.5,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "new-orleans", "iba-unforgettable"]
+  },
+  {
+    "id": "monte-carlo",
+    "name": "Monte Carlo",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1948,
+      "place": "USA",
+      "creator": "David Embury"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "An Old Fashioned where herbal Benedictine replaces the sugar. Complex and dry.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.5,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "herbal"]
+  },
+  {
+    "id": "improved-whiskey-cocktail",
+    "name": "Improved Whiskey Cocktail",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1876,
+      "place": "New York, USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "The bridge between the primitive sling and the modern cocktail. Maraschino adds a funky nuttiness.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.8,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "complex"]
+  },
+  {
+    "id": "fancy-free",
+    "name": "Fancy Free",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1940,
+      "place": "Hollywood, USA",
+      "creator": "Don the Beachcomber"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Donn Beach's take on the Old Fashioned. Maraschino provides the sweetener.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "old-fashioned"]
+  },
+  {
+    "id": "bentons-old-fashioned",
+    "name": "Benton's Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "origin": {
+      "year": 2008,
+      "place": "New York, USA",
+      "creator": "Don Lee"
+    },
+    "spec": [
+      { "ingredientId": "bourbon-bacon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "maple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "The most famous fat-washed cocktail. Smoky bacon and maple syrup.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.4,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "old-fashioned", "savory", "unlisted-ingredient"]
+  },
+  {
+    "id": "oaxaca-old-fashioned",
+    "name": "Oaxaca Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "origin": {
+      "year": 2007,
+      "place": "New York, USA",
+      "creator": "Phil Ward"
+    },
+    "spec": [
+      { "ingredientId": "tequila-reposado", "amount": 45, "unit": "ml" },
+      { "ingredientId": "mezcal", "amount": 15, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "mole-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "The drink that launched the mezcal craze. Smoky, earthy, and profound.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.3,
+      "smoky": 0.5,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["modern", "tequila", "mezcal", "old-fashioned", "smoky"]
+  },
+  {
+    "id": "rum-old-fashioned",
+    "name": "Rum Old Fashioned",
+    "template": "old-fashioned",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 60, "unit": "ml" },
+      { "ingredientId": "demerara-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Aged rum provides natural sweetness and caramel notes that whiskey lacks.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.3,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "old-fashioned"]
+  },
+  {
+    "id": "tequila-old-fashioned",
+    "name": "Tequila Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "tequila-añejo", "amount": 60, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Aged agave spirits shine here, highlighting vanilla and pepper notes.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "tequila", "old-fashioned"]
+  },
+  {
+    "id": "brandy-old-fashioned",
+    "name": "Brandy Old Fashioned",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1850,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "brandy", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "The original pre-prohibition style. Fruity and rich cognac character.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "brandy", "old-fashioned"]
+  },
+  {
+    "id": "japanese-old-fashioned",
+    "name": "Japanese Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "japanese-whisky", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "Delicate and precise. Highlighting the floral notes of Japanese whisky.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "whiskey", "old-fashioned"]
+  },
+  {
+    "id": "scotch-old-fashioned",
+    "name": "Scotch Old Fashioned",
+    "template": "old-fashioned",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Honey pairs perfectly with the maltiness of scotch.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.1,
+      "smoky": 0.3,
+      "creamy": 0.1,
+      "nutty": 0.1,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "old-fashioned"]
+  },
+  {
+    "id": "anejo-old-fashioned",
+    "name": "Añejo Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "place": "New York, USA",
+      "creator": "Julie Reiner"
+    },
+    "spec": [
+      { "ingredientId": "tequila-añejo", "amount": 60, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "A sophisticated tequila cocktail that treats agave spirit with the respect usually reserved for whiskey.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "tequila", "old-fashioned"]
+  },
+  {
+    "id": "coffee-old-fashioned",
+    "name": "Coffee Old Fashioned",
+    "template": "old-fashioned",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 45, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "coffee-bean",
+    "description": "Breakfast and nightcap in one. Coffee liqueur replaces some sugar for depth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "old-fashioned", "coffee"]
+  }
+]

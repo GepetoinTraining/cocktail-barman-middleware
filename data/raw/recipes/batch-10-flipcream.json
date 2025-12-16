@@ -1,0 +1,494 @@
+[
+  {
+    "id": "whiskey-flip",
+    "name": "Whiskey Flip",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1862,
+      "place": "USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "A whole egg provides a rich, creamy texture without dairy. Warming and substantial.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.8,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "flip", "savory", "winter", "unlisted-ingredient"]
+  },
+  {
+    "id": "brandy-flip",
+    "name": "Brandy Flip",
+    "template": "flip",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "brandy", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "The quintessential flip. Brandy and egg create a rich, custard-like cocktail.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.8,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "brandy", "flip", "winter"]
+  },
+  {
+    "id": "rum-flip",
+    "name": "Rum Flip",
+    "template": "flip",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "Dark rum adds molasses notes that pair perfectly with the rich egg.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.8,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "flip", "winter"]
+  },
+  {
+    "id": "porto-flip",
+    "name": "Porto Flip",
+    "template": "flip",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "brandy", "amount": 15, "unit": "ml" },
+      { "ingredientId": "port-ruby", "amount": 45, "unit": "ml" },
+      { "ingredientId": "egg-yolk", "amount": 1, "unit": "whole" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "A sophisticated after-dinner drink. Rich port wine fortified with brandy and yolk.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.7,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "brandy", "flip", "dessert", "iba-unforgettable"]
+  },
+  {
+    "id": "white-russian",
+    "name": "White Russian",
+    "template": "flip",
+    "category": "modern",
+    "origin": {
+      "year": 1949,
+      "place": "Brussels, Belgium",
+      "creator": "Gustave Tops"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 50, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 20, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "none",
+    "description": "The Dude abides. Vodka, coffee liqueur, and cream. Simple and decadent.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.8,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "creamy", "dessert", "iba-contemporary"]
+  },
+  {
+    "id": "black-russian",
+    "name": "Black Russian",
+    "template": "old-fashioned",
+    "category": "modern",
+    "origin": {
+      "year": 1949,
+      "place": "Brussels, Belgium",
+      "creator": "Gustave Tops"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 50, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 20, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "none",
+    "description": "The precursor to the White Russian. Darker, stronger, and more coffee-forward.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.4,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.4,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "coffee", "dessert", "iba-contemporary"]
+  },
+  {
+    "id": "mudslide",
+    "name": "Mudslide",
+    "template": "flip",
+    "category": "modern",
+    "origin": {
+      "year": 1970,
+      "place": "Grand Cayman"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 30, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cream-liqueur", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "chocolate-shavings",
+    "description": "A boozy milkshake without the ice cream. Sweet, creamy, and dangerous.",
+    "flavorProfile": {
+      "sweet": 0.8,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "creamy", "dessert", "party", "unlisted-ingredient"]
+  },
+  {
+    "id": "colorado-bulldog",
+    "name": "Colorado Bulldog",
+    "template": "flip",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 45, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cola", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "none",
+    "description": "A White Russian topped with cola. The fizz cuts through the heavy cream.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.1,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.7,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "creamy", "dessert"]
+  },
+  {
+    "id": "brandy-alexander",
+    "name": "Brandy Alexander",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1922,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 30, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "The ultimate dessert cocktail. Equal parts brandy, chocolate, and cream.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["classic", "brandy", "creamy", "dessert", "iba-unforgettable"]
+  },
+  {
+    "id": "grasshopper",
+    "name": "Grasshopper",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1918,
+      "place": "New Orleans, USA"
+    },
+    "spec": [
+      { "ingredientId": "creme-de-menthe-green", "amount": 30, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-white", "amount": 30, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-fresh",
+    "description": "Mint chocolate chip ice cream in liquid form. Sweet, green, and nostalgic.",
+    "flavorProfile": {
+      "sweet": 0.8,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.6,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["classic", "creamy", "dessert", "iba-contemporary"]
+  },
+  {
+    "id": "pink-squirrel",
+    "name": "Pink Squirrel",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1941,
+      "place": "Milwaukee, USA"
+    },
+    "spec": [
+      { "ingredientId": "creme-de-noyaux", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-white", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 45, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "A pink, almond-flavored dessert drink from the supper club era.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.8,
+      "floral": 0.2
+    },
+    "tags": ["classic", "creamy", "dessert", "supper-club", "unlisted-ingredient"]
+  },
+  {
+    "id": "golden-cadillac",
+    "name": "Golden Cadillac",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1952,
+      "place": "California, USA"
+    },
+    "spec": [
+      { "ingredientId": "galliano", "amount": 30, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-white", "amount": 30, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "chocolate-shavings",
+    "description": "A rich, herbal, golden cream cocktail. Vanilla and anise notes dominate.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.4,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["classic", "creamy", "dessert", "disco-era"]
+  },
+  {
+    "id": "eggnog",
+    "name": "Eggnog",
+    "template": "flip",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "brandy", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "milk", "amount": 60, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "nutmeg",
+    "description": "The holiday staple. Rich, spiced, and boozy custard in a glass.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 1.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "creamy", "winter", "holiday"]
+  },
+  {
+    "id": "tom-and-jerry",
+    "name": "Tom & Jerry",
+    "template": "hot",
+    "category": "classic",
+    "origin": {
+      "year": 1847,
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "brandy", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "whole-egg", "amount": 1, "unit": "whole" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "milk", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "A hot variation of eggnog. Requires a 'batter' base, but often made to order.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "hot", "winter", "holiday", "creamy"]
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "alexander",
+    "name": "Alexander",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "year": 1915,
+      "place": "New York, USA",
+      "creator": "Troy Alexander"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-white", "amount": 30, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "The original Alexander. Gin provides a botanical cut to the rich cream that brandy lacks.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.4,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.2,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "creamy", "dessert", "iba-unforgettable"]
+  },
+  {
+    "id": "angel-face",
+    "name": "Angel Face",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "London, UK",
+      "creator": "Harry Craddock"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "calvados", "amount": 30, "unit": "ml" },
+      { "ingredientId": "liqueur-apricot", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "none",
+    "description": "A potent equal-parts prohibition classic. Fruity, dry, and balanced.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.8,
+      "botanical": 0.4,
+      "citrus": 0.0,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "brandy", "strong", "equal-parts", "iba-unforgettable"]
+  },
+  {
+    "id": "bacardi-cocktail",
+    "name": "Bacardi",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1917,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 20, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Essentially a Daiquiri with grenadine. Legally must be made with Bacardi rum.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "sour", "iba-unforgettable"]
+  },
+  {
+    "id": "casino",
+    "name": "Casino",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1916,
+      "place": "New York, USA",
+      "creator": "Hugo Ensslin"
+    },
+    "spec": [
+      { "ingredientId": "gin-old-tom", "amount": 40, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 10, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 10, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "An Aviation without the violet, or a gin sour with maraschino backing. Tart and dry.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.4,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "gin", "sour", "iba-unforgettable"]
+  },
+  {
+    "id": "hanky-panky",
+    "name": "Hanky Panky",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1925,
+      "place": "London, UK",
+      "creator": "Ada Coleman"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "fernet-branca", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A sweet martini with a magical kick of Fernet. The Savoy Hotel's legendary creation.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.6,
+      "botanical": 0.5,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.7,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "martini", "herbal", "iba-unforgettable"]
+  },
+  {
+    "id": "monkey-gland",
+    "name": "Monkey Gland",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "Paris, France",
+      "creator": "Harry MacElhone"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 45, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "grenadine", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Named after a questionable medical procedure. Gin and orange juice with an absinthe nose.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.4,
+      "citrus": 0.6,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "sour", "fruity", "iba-unforgettable"]
+  },
+  {
+    "id": "paradise",
+    "name": "Paradise",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "London, UK",
+      "creator": "Harry Craddock"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "liqueur-apricot", "amount": 20, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "none",
+    "description": "A fruity, slightly sweet gin cocktail. A predecessor to the martini-style fruit drinks.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.4,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "sour", "fruity", "iba-unforgettable"]
+  },
+  {
+    "id": "planters-punch",
+    "name": "Planter's Punch",
+    "template": "tiki",
+    "category": "classic",
+    "origin": {
+      "year": 1879,
+      "place": "Jamaica"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 35, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 35, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 20, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 10, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 10, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 3, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "pineapple-wedge",
+    "description": "One of sour, two of sweet, three of strong, four of weak. The IBA version is a bit fancier.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.3,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "tiki", "punch", "iba-unforgettable"]
+  },
+  {
+    "id": "rusty-nail",
+    "name": "Rusty Nail",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1937,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 45, "unit": "ml" },
+      { "ingredientId": "drambuie", "amount": 25, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "Scotch and Drambuie. A sweet, herbal slow-sipper.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "herbal", "iba-unforgettable"]
+  },
+  {
+    "id": "stinger",
+    "name": "Stinger",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1890,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 50, "unit": "ml" },
+      { "ingredientId": "creme-de-menthe-white", "amount": 20, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-fresh",
+    "description": "The society drink of the Gilded Age. Brandy and mint, served cold.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.3,
+      "herbal": 0.6,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "brandy", "digestif", "mint", "iba-unforgettable"]
+  }
+]

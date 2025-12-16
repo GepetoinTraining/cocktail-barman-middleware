@@ -1,0 +1,401 @@
+[
+  {
+    "id": "kir-royale",
+    "name": "Kir Royale",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1940,
+      "place": "France",
+      "creator": "Canon Félix Kir"
+    },
+    "spec": [
+      { "ingredientId": "creme-de-cassis", "amount": 15, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "A sparking version of the Kir. Blackcurrant liqueur topped with champagne.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "sparkling", "french", "fruity", "iba-contemporary"]
+  },
+  {
+    "id": "mimosa",
+    "name": "Mimosa",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1925,
+      "place": "Paris, France",
+      "creator": "Frank Meier"
+    },
+    "spec": [
+      { "ingredientId": "orange-juice", "amount": 75, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 75, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "orange-slice",
+    "description": "The quintessential brunch cocktail. Crisp, fruity, and light.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "sparkling", "brunch", "fruity", "iba-contemporary"]
+  },
+  {
+    "id": "bellini",
+    "name": "Bellini",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1948,
+      "place": "Venice, Italy",
+      "creator": "Giuseppe Cipriani"
+    },
+    "spec": [
+      { "ingredientId": "peach-puree", "amount": 50, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 100, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "peach-slice",
+    "description": "White peach puree and prosecco. A Venetian masterpiece.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "sparkling", "italian", "fruity", "iba-contemporary", "unlisted-ingredient"]
+  },
+  {
+    "id": "rossini",
+    "name": "Rossini",
+    "template": "spritz",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "strawberry-puree", "amount": 50, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 100, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "strawberry-fresh",
+    "description": "A strawberry variation of the Bellini. Sweet, red, and aromatic.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "sparkling", "fruity"]
+  },
+  {
+    "id": "death-in-the-afternoon",
+    "name": "Death in the Afternoon",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1935,
+      "creator": "Ernest Hemingway"
+    },
+    "spec": [
+      { "ingredientId": "absinthe", "amount": 45, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Hemingway's potent mix. The champagne reactivates the herbs in the absinthe.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.2,
+      "bitter": 0.3,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.9,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["classic", "sparkling", "absinthe", "strong"]
+  },
+  {
+    "id": "champagne-cocktail",
+    "name": "Champagne Cocktail",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1862,
+      "place": "USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "sugar-cube", "amount": 1, "unit": "cube" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" },
+      { "ingredientId": "cognac", "amount": 15, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "One of the oldest cocktail forms. The sugar cube creates a fountain of bubbles.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "sparkling", "brandy", "iba-contemporary"]
+  },
+  {
+    "id": "black-velvet",
+    "name": "Black Velvet",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1861,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "stout-beer", "amount": 90, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Created to mourn Prince Albert. The silkiness of stout meets the acidity of champagne.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.2,
+      "bitter": 0.4,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.2,
+      "creamy": 0.3,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["classic", "sparkling", "beer", "british", "unlisted-ingredient"]
+  },
+  {
+    "id": "chicago-cocktail",
+    "name": "Chicago Cocktail",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "place": "Chicago, USA"
+    },
+    "spec": [
+      { "ingredientId": "brandy", "amount": 45, "unit": "ml" },
+      { "ingredientId": "curacao-orange", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "champagne", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "A Brandy Champagne Cocktail with a sugary rim and orange liqueur.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "sparkling", "brandy"]
+  },
+  {
+    "id": "seelbach",
+    "name": "Seelbach",
+    "template": "spritz",
+    "category": "modern",
+    "origin": {
+      "year": 1995,
+      "place": "Louisville, USA",
+      "creator": "Adam Seger"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 7, "unit": "dash" },
+      { "ingredientId": "peychauds-bitters", "amount": 7, "unit": "dash" },
+      { "ingredientId": "champagne", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "orange-twist",
+    "description": "A forgotten classic that wasn't. Bourbon and a massive amount of bitters topped with bubbles.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.2,
+      "bitter": 0.5,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.5,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "sparkling", "whiskey", "bitter"]
+  },
+  {
+    "id": "airmail",
+    "name": "Airmail",
+    "template": "collins",
+    "category": "classic",
+    "origin": {
+      "year": 1949,
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-gold", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wheel",
+    "description": "It ought to make you fly high. A Honey Daiquiri lengthened with champagne.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "sparkling", "rum", "cuban"]
+  },
+  {
+    "id": "old-cuban",
+    "name": "Old Cuban",
+    "template": "collins",
+    "category": "modern",
+    "origin": {
+      "year": 2001,
+      "place": "New York, USA",
+      "creator": "Audrey Saunders"
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 30, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 6, "unit": "leaf" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" },
+      { "ingredientId": "champagne", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-leaf",
+    "description": "A Mojito in a tuxedo. Refined, aged rum complexity with a champagne finish.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.6,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "sparkling", "rum", "iba-new-era"]
+  }
+]

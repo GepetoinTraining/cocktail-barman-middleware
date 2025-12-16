@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "batida-de-maracuja",
+    "name": "Batida de Maracujá",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "place": "Brazil"
+    },
+    "spec": [
+      { "ingredientId": "cachaça", "amount": 60, "unit": "ml" },
+      { "ingredientId": "passion-fruit-puree", "amount": 30, "unit": "ml" },
+      { "ingredientId": "condensed-milk", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "passion-fruit",
+    "description": "Tangy passion fruit meets creamy sweetness and cane spirit. A Brazilian staple.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.9,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.7,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "cachaça", "brazilian", "creamy", "fruity"]
+  },
+  {
+    "id": "rabo-de-galo",
+    "name": "Rabo de Galo",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1950,
+      "place": "São Paulo, Brazil"
+    },
+    "spec": [
+      { "ingredientId": "cachaça", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cynar", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "orange-peel",
+    "description": "Literally 'Cocktail' (Rooster's Tail). The Brazilian Negroni/Manhattan hybrid.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.4,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cachaça", "brazilian", "bitter", "iba-new-era"]
+  },
+  {
+    "id": "leite-de-onca",
+    "name": "Leite de Onça",
+    "template": "flip",
+    "category": "classic",
+    "origin": {
+      "place": "Brazil"
+    },
+    "spec": [
+      { "ingredientId": "cachaça", "amount": 30, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-white", "amount": 30, "unit": "ml" },
+      { "ingredientId": "milk", "amount": 30, "unit": "ml" },
+      { "ingredientId": "condensed-milk", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "cinnamon-powder",
+    "description": "'Jaguar Milk'. A sweet, potent, creamy punch often served at June Festivals.",
+    "flavorProfile": {
+      "sweet": 0.8,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.9,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cachaça", "brazilian", "creamy", "party", "unlisted-ingredient"]
+  },
+  {
+    "id": "cantarito",
+    "name": "Cantarito",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "place": "Jalisco, Mexico"
+    },
+    "spec": [
+      { "ingredientId": "tequila-reposado", "amount": 60, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-soda", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "clay-pot",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "The Paloma's rustic cousin. Served in a clay pot (cantarito) to keep it cold.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["regional", "mexican", "tequila", "highball", "citrus", "unlisted-ingredient"]
+  },
+  {
+    "id": "vampiro",
+    "name": "Vampiro",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "place": "Mexico"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 50, "unit": "ml" },
+      { "ingredientId": "sangrita", "amount": 70, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 10, "unit": "ml" },
+      { "ingredientId": "grapefruit-soda", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Tequila and Sangrita topped with soda. Savory, spicy, and red.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.6,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["regional", "mexican", "tequila", "savory", "unlisted-ingredient"]
+  },
+  {
+    "id": "batanga",
+    "name": "Batanga",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "year": 1961,
+      "place": "Tequila, Mexico",
+      "creator": "Don Javier Delgado Corona"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cola", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "salt-rim",
+    "description": "A Cuba Libre made with Tequila. Traditionally stirred with a knife.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["regional", "mexican", "tequila", "highball", "party", "unlisted-ingredient"]
+  },
+  {
+    "id": "mexican-firing-squad",
+    "name": "Mexican Firing Squad",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1937,
+      "place": "Mexico City, Mexico"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "A rosy Margarita variant. Grenadine and bitters add depth and spice.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.4,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "mexican", "tequila", "sour"]
+  },
+  {
+    "id": "la-paloma-italiana",
+    "name": "La Paloma Italiana",
+    "template": "highball",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "tequila-reposado", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "grapefruit-peel",
+    "description": "A bitter, Italian-influenced take on the Paloma.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.3,
+      "boozy": 0.3,
+      "botanical": 0.1,
+      "citrus": 0.6,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "mexican", "tequila", "bitter", "highball"]
+  },
+  {
+    "id": "el-presidente",
+    "name": "El Presidente",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1910,
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "curacao-orange", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "The Cuban Manhattan. Elegant, complex, and vermouth-driven.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.6,
+      "botanical": 0.2,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "cuban", "rum", "stirred"]
+  },
+  {
+    "id": "mary-pickford",
+    "name": "Mary Pickford",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "Havana, Cuba",
+      "creator": "Fred Kaufmann"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Created for the silent film star. Sweet, fruity, and deceptively strong.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.1
+    },
+    "tags": ["classic", "cuban", "rum", "fruity", "iba-unforgettable"]
+  },
+  {
+    "id": "mulata",
+    "name": "Mulata",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 60, "unit": "ml" },
+      { "ingredientId": "creme-de-cacao-dark", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "coupe",
+    "ice": "crushed",
+    "garnish": "lime-wheel",
+    "description": "A frozen Daiquiri riff with dark cacao. Smoky, sweet, and tart.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cuban", "rum", "chocolate"]
+  },
+  {
+    "id": "chilcano",
+    "name": "Chilcano",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "place": "Peru"
+    },
+    "spec": [
+      { "ingredientId": "pisco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-ale", "amount": 120, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Peru's favorite highball. More popular locally than the Pisco Sour.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.3,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "peruvian", "pisco", "highball"]
+  },
+  {
+    "id": "pisco-punch",
+    "name": "Pisco Punch",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1853,
+      "place": "San Francisco, USA",
+      "creator": "Duncan Nicol"
+    },
+    "spec": [
+      { "ingredientId": "pisco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "pineapple-wedge",
+    "description": "A legendary 19th-century punch. Fruity, potent, and smooth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "peruvian", "pisco", "punch"]
+  },
+  {
+    "id": "capitan",
+    "name": "Capitán",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "place": "Peru"
+    },
+    "spec": [
+      { "ingredientId": "pisco", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "The Peruvian Manhattan. Pisco's floral notes pair elegantly with vermouth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.3,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.5
+    },
+    "tags": ["classic", "peruvian", "pisco", "manhattan"]
+  },
+  {
+    "id": "garibaldi",
+    "name": "Garibaldi",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "campari", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-wedge",
+    "description": "Campari and fluffy orange juice. Named after the unifier of Italy.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.4,
+      "boozy": 0.2,
+      "botanical": 0.2,
+      "citrus": 0.8,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "italian", "aperitivo", "low-abv"]
+  },
+  {
+    "id": "kir",
+    "name": "Kir",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "place": "Burgundy, France"
+    },
+    "spec": [
+      { "ingredientId": "creme-de-cassis", "amount": 15, "unit": "ml" },
+      { "ingredientId": "white-wine-dry", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "The original aperitif. Aligoté wine sweetened with blackcurrant liqueur.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "french", "wine", "low-abv", "unlisted-ingredient"]
+  },
+  {
+    "id": "between-the-sheets",
+    "name": "Between the Sheets",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "Paris, France"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cognac", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A provocative riff on the Sidecar with added rum.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "french", "brandy", "rum", "sour", "iba-unforgettable"]
+  },
+  {
+    "id": "pimms-cup",
+    "name": "Pimm's Cup",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1823,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "liqueur-pimms", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "cucumber",
+    "description": "The taste of Wimbledon. Herbal liqueur, lemonade, and a salad of garnish.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.2,
+      "boozy": 0.2,
+      "botanical": 0.4,
+      "citrus": 0.3,
+      "fruity": 0.3,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "british", "highball", "summer", "low-abv", "unlisted-ingredient"]
+  },
+  {
+    "id": "bramble",
+    "name": "Bramble",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1984,
+      "place": "London, UK",
+      "creator": "Dick Bradsell"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "creme-de-mure", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "blackberry",
+    "description": "A British modern classic. Gin sour laced with blackberry liqueur.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.4,
+      "citrus": 0.5,
+      "fruity": 0.6,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "gin", "british", "fruity", "iba-contemporary", "unlisted-ingredient"]
+  },
+  {
+    "id": "bucks-fizz",
+    "name": "Buck's Fizz",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1921,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "orange-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "champagne", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "flute",
+    "ice": "none",
+    "garnish": "orange-twist",
+    "description": "The British precursor to the Mimosa. More wine, less juice.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "british", "brunch", "sparkling"]
+  },
+  {
+    "id": "japanese-slipper",
+    "name": "Japanese Slipper",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1984,
+      "place": "Melbourne, Australia",
+      "creator": "Jean-Paul Bourguignon"
+    },
+    "spec": [
+      { "ingredientId": "midori", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Neon green and sweet-tart. A disco-era survivor.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "liqueur", "fruity", "disco-era"]
+  },
+  {
+    "id": "tokyo-tea",
+    "name": "Tokyo Tea",
+    "template": "highball",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" },
+      { "ingredientId": "vodka", "amount": 15, "unit": "ml" },
+      { "ingredientId": "rum-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "tequila-blanco", "amount": 15, "unit": "ml" },
+      { "ingredientId": "midori", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-wedge",
+    "description": "A Long Island Iced Tea variant. Melon liqueur turns it green and fruity.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "strong", "highball", "long-island-variant"]
+  },
+  {
+    "id": "sakura-martini",
+    "name": "Sakura Martini",
+    "template": "martini",
+    "category": "modern",
+    "origin": {
+      "place": "Japan"
+    },
+    "spec": [
+      { "ingredientId": "sake", "amount": 45, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "flower-edible",
+    "description": "Inspired by cherry blossoms. Delicate, floral, and smooth.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.4,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.8
+    },
+    "tags": ["modern", "japanese", "martini", "floral", "unlisted-ingredient"]
+  },
+  {
+    "id": "rebujito",
+    "name": "Rebujito",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "place": "Andalusia, Spain"
+    },
+    "spec": [
+      { "ingredientId": "sherry-fino", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 120, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 4, "unit": "leaf" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "mint-sprig",
+    "description": "The drink of the Feria de Abril. Dry sherry and soda make a perfect refresher.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["regional", "spanish", "sherry", "highball", "summer"]
+  },
+  {
+    "id": "tinto-de-verano",
+    "name": "Tinto de Verano",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "place": "Spain"
+    },
+    "spec": [
+      { "ingredientId": "red-wine-dry", "amount": 90, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "'Summer Red Wine'. Simpler and more popular in Spain than Sangria.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["regional", "spanish", "wine", "summer", "unlisted-ingredient"]
+  },
+  {
+    "id": "sangria",
+    "name": "Sangria",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "place": "Spain"
+    },
+    "spec": [
+      { "ingredientId": "red-wine-dry", "amount": 90, "unit": "ml" },
+      { "ingredientId": "brandy", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "fruit-mixed", "amount": 30, "unit": "gram" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "The world-famous Spanish wine punch. Fruity, wine-forward, and communal.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "spanish", "wine", "party", "fruity", "unlisted-ingredient"]
+  },
+  {
+    "id": "agua-de-valencia",
+    "name": "Agua de Valencia",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "year": 1959,
+      "place": "Valencia, Spain"
+    },
+    "spec": [
+      { "ingredientId": "sparkling-wine", "amount": 90, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "vodka", "amount": 15, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "A potent mix of Cava, orange juice, and spirits. Deceptively easy to drink.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.2,
+      "citrus": 0.7,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["regional", "spanish", "sparkling", "party", "strong"]
+  },
+  {
+    "id": "kalimotxo",
+    "name": "Kalimotxo",
+    "template": "highball",
+    "category": "regional",
+    "origin": {
+      "place": "Basque Country, Spain"
+    },
+    "spec": [
+      { "ingredientId": "red-wine-dry", "amount": 90, "unit": "ml" },
+      { "ingredientId": "cola", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-slice",
+    "description": "Red wine and cola. A Basque icon that tastes better than it sounds.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["regional", "spanish", "wine", "party"]
+  }
+]

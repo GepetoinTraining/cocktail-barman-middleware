@@ -1,0 +1,354 @@
+[
+  {
+    "id": "mezcal-mule",
+    "name": "Mezcal Mule",
+    "template": "highball",
+    "category": "modern",
+    "origin": {
+      "year": 2009,
+      "place": "New York, USA",
+      "creator": "Jim Meehan"
+    },
+    "spec": [
+      { "ingredientId": "mezcal", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 90, "unit": "ml" },
+      { "ingredientId": "passion-fruit-puree", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cucumber", "amount": 3, "unit": "slice" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "candied-ginger",
+    "description": "The PDT version adds passion fruit and cucumber to the smoky mule format.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.5,
+      "herbal": 0.1,
+      "spicy": 0.4,
+      "smoky": 0.5,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "mezcal", "highball", "spicy", "smoky", "pdt-classic", "unlisted-ingredient"]
+  },
+  {
+    "id": "bicicletta",
+    "name": "Bicicletta",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "place": "Italy"
+    },
+    "spec": [
+      { "ingredientId": "campari", "amount": 45, "unit": "ml" },
+      { "ingredientId": "white-wine-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "lemon-twist",
+    "description": "Named after the wobbly bike ride home. Similar to a Spritz but with still wine.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.2,
+      "bitter": 0.5,
+      "boozy": 0.3,
+      "botanical": 0.2,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.4,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "italian", "low-abv", "bitter", "aperitivo"]
+  },
+  {
+    "id": "vermouth-and-tonic",
+    "name": "Vermouth & Tonic",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "sweet-vermouth", "amount": 60, "unit": "ml" },
+      { "ingredientId": "tonic-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "The quintessential low-ABV highball. Works with sweet, dry, or blanc vermouth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.1,
+      "bitter": 0.3,
+      "boozy": 0.1,
+      "botanical": 0.4,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "low-abv", "vermouth", "highball"]
+  },
+  {
+    "id": "coronation",
+    "name": "Coronation",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1902
+    },
+    "spec": [
+      { "ingredientId": "sherry-fino", "amount": 30, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-twist",
+    "description": "A dry, nutty, and elegant stirred cocktail from the turn of the century.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.4,
+      "floral": 0.1
+    },
+    "tags": ["classic", "low-abv", "sherry", "dry"]
+  },
+  {
+    "id": "dunlop",
+    "name": "Dunlop",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1900
+    },
+    "spec": [
+      { "ingredientId": "sherry-oloroso", "amount": 45, "unit": "ml" },
+      { "ingredientId": "rum-aged", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Sherry fortified with rum. Rich, nutty, and stiff.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.6,
+      "floral": 0.0
+    },
+    "tags": ["classic", "sherry", "rum", "stirred"]
+  },
+  {
+    "id": "adios-motherfucker",
+    "name": "AMF (Adios Motherfucker)",
+    "template": "highball",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 15, "unit": "ml" },
+      { "ingredientId": "rum-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "tequila-blanco", "amount": 15, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" },
+      { "ingredientId": "curacao-blue", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 25, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 25, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "cherry-maraschino",
+    "description": "A blue Long Island Iced Tea. Neon, strong, and notorious.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.8,
+      "botanical": 0.1,
+      "citrus": 0.4,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "strong", "highball", "blue"]
+  },
+  {
+    "id": "trash-can",
+    "name": "Trash Can",
+    "template": "highball",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 15, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" },
+      { "ingredientId": "rum-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "curacao-blue", "amount": 15, "unit": "ml" },
+      { "ingredientId": "triple-sec", "amount": 15, "unit": "ml" },
+      { "ingredientId": "peach-schnapps", "amount": 15, "unit": "ml" },
+      { "ingredientId": "energy-drink", "amount": 240, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "none",
+    "description": "Specifically designed to turn the drinker's tongue blue and erase their memory. Contains Red Bull.",
+    "flavorProfile": {
+      "sweet": 0.8,
+      "sour": 0.1,
+      "bitter": 0.1,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.5,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "strong", "highball", "high-energy"]
+  },
+  {
+    "id": "fishbowl",
+    "name": "Fishbowl",
+    "template": "highball",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "rum-coconut", "amount": 60, "unit": "ml" },
+      { "ingredientId": "curacao-blue", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 120, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "bowl",
+    "ice": "cubed",
+    "garnish": "candy-fish",
+    "description": "A communal party drink served in a bowl. Sweet, tropical, and blue.",
+    "flavorProfile": {
+      "sweet": 0.9,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["party", "punch", "blue", "tropical", "unlisted-ingredient"]
+  },
+  {
+    "id": "jungle-juice",
+    "name": "Jungle Juice",
+    "template": "highball",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 120, "unit": "ml" },
+      { "ingredientId": "fruit-punch", "amount": 240, "unit": "ml" },
+      { "ingredientId": "fruit-mixed", "amount": 100, "unit": "gram" }
+    ],
+    "technique": "build",
+    "glass": "bowl",
+    "ice": "large-cube",
+    "garnish": "fruit-mixed",
+    "description": "The improvised punch of house parties everywhere. Quantity over quality.",
+    "flavorProfile": {
+      "sweet": 0.9,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 1.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "punch", "fruity", "unlisted-ingredient"]
+  },
+  {
+    "id": "frose",
+    "name": "Frosé",
+    "template": "frozen",
+    "category": "modern",
+    "origin": {
+      "year": 2016,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "rose-wine", "amount": 120, "unit": "ml" },
+      { "ingredientId": "vodka", "amount": 30, "unit": "ml" },
+      { "ingredientId": "strawberry-syrup", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "wine-glass",
+    "ice": "crushed",
+    "garnish": "strawberry-fresh",
+    "description": "Frozen Rosé wine. The viral hit of the 2010s summers.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "frozen", "wine", "summer", "unlisted-ingredient"]
+  }
+]

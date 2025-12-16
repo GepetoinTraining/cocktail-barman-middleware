@@ -1,0 +1,725 @@
+[
+  {
+    "id": "mint-julep",
+    "name": "Mint Julep",
+    "template": "julep",
+    "category": "classic",
+    "origin": {
+      "year": 1803,
+      "place": "Virginia, USA"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" }
+    ],
+    "technique": "build",
+    "glass": "julep-tin",
+    "ice": "crushed",
+    "garnish": "mint-bouquet",
+    "description": "The Kentucky Derby classic. Bourbon, mint, sugar, and ice. Served frosted.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.6,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "julep", "summer", "iba-contemporary"]
+  },
+  {
+    "id": "whiskey-smash",
+    "name": "Whiskey Smash",
+    "template": "julep",
+    "category": "classic",
+    "origin": {
+      "year": 1887,
+      "place": "USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-wedge", "amount": 3, "unit": "wedge" },
+      { "ingredientId": "mint-fresh", "amount": 6, "unit": "leaf" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "A citrusy cousin to the Julep. Muddled lemon makes it brighter and more approachable.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "julep", "fruity", "unlisted-ingredient"]
+  },
+  {
+    "id": "gin-basil-smash",
+    "name": "Gin Basil Smash",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2008,
+      "place": "Hamburg, Germany",
+      "creator": "Jörg Meyer"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "basil-fresh", "amount": 12, "unit": "leaf" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "basil-fresh",
+    "description": "A modern masterpiece. Green, herbal, fresh, and perfectly balanced.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.6,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.9,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "gin", "sour", "herbal", "iba-new-era"]
+  },
+  {
+    "id": "brandy-smash",
+    "name": "Brandy Smash",
+    "template": "julep",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "brandy", "amount": 60, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 6, "unit": "leaf" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "The original Smash. Fruity brandy pairs beautifully with fresh mint.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.4,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "brandy", "julep"]
+  },
+  {
+    "id": "georgia-mint-julep",
+    "name": "Georgia Mint Julep",
+    "template": "julep",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "cognac", "amount": 45, "unit": "ml" },
+      { "ingredientId": "liqueur-apricot", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" }
+    ],
+    "technique": "build",
+    "glass": "julep-tin",
+    "ice": "crushed",
+    "garnish": "mint-bouquet",
+    "description": "A Southern variation using peach or apricot brandy. Fruity and lush.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.6,
+      "herbal": 0.5,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "brandy", "julep", "fruity"]
+  },
+  {
+    "id": "prescription-julep",
+    "name": "Prescription Julep",
+    "template": "julep",
+    "category": "classic",
+    "origin": {
+      "year": 1857,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 45, "unit": "ml" },
+      { "ingredientId": "rye-whiskey", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" }
+    ],
+    "technique": "build",
+    "glass": "julep-tin",
+    "ice": "crushed",
+    "garnish": "mint-bouquet",
+    "description": "The sophisticated Julep. A split base of rye and cognac adds complexity.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "brandy", "julep"]
+  },
+  {
+    "id": "chartreuse-swizzle",
+    "name": "Chartreuse Swizzle",
+    "template": "tiki",
+    "category": "modern",
+    "origin": {
+      "year": 2003,
+      "place": "San Francisco, USA",
+      "creator": "Marco Dionysos"
+    },
+    "spec": [
+      { "ingredientId": "chartreuse-green", "amount": 45, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "swizzle",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "mint-bouquet",
+    "description": "A modern cult classic. Herbal powerhouse Chartreuse meets Tiki structure.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.4,
+      "herbal": 0.9,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["modern", "herbal", "swizzle", "tiki"]
+  },
+  {
+    "id": "hot-toddy",
+    "name": "Hot Toddy",
+    "template": "hot",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "whiskey-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "water-hot", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "lemon-wheel",
+    "description": "The original cure-all. Whiskey, lemon, honey, and hot water.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "hot", "whiskey", "winter", "unlisted-ingredient"]
+  },
+  {
+    "id": "irish-coffee",
+    "name": "Irish Coffee",
+    "template": "hot",
+    "category": "classic",
+    "origin": {
+      "year": 1943,
+      "place": "Foynes, Ireland",
+      "creator": "Joe Sheridan"
+    },
+    "spec": [
+      { "ingredientId": "irish-whiskey", "amount": 45, "unit": "ml" },
+      { "ingredientId": "coffee-hot", "amount": 120, "unit": "ml" },
+      { "ingredientId": "sugar-demerara", "amount": 2, "unit": "spoon" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "Hot coffee, Irish whiskey, and sugar, topped with cold cream. Do not stir.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.1,
+      "bitter": 0.3,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.4,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["classic", "hot", "whiskey", "coffee", "iba-contemporary"]
+  },
+  {
+    "id": "spanish-coffee",
+    "name": "Spanish Coffee",
+    "template": "hot",
+    "category": "modern",
+    "origin": {
+      "place": "Portland, USA",
+      "creator": "Huber's"
+    },
+    "spec": [
+      { "ingredientId": "rum-overproof", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "coffee-hot", "amount": 90, "unit": "ml" },
+      { "ingredientId": "heavy-cream", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "nutmeg",
+    "description": "A theatrical coffee cocktail. Often caramelized with fire.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.4,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["modern", "hot", "rum", "coffee"]
+  },
+  {
+    "id": "hot-buttered-rum",
+    "name": "Hot Buttered Rum",
+    "template": "hot",
+    "category": "classic",
+    "origin": {
+      "year": 1650,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 60, "unit": "ml" },
+      { "ingredientId": "butter-batter", "amount": 30, "unit": "ml" },
+      { "ingredientId": "water-hot", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "cinnamon-stick",
+    "description": "Colonial America's favorite winter drink. Rich, spiced, and buttery.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.4,
+      "smoky": 0.1,
+      "creamy": 0.6,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "hot", "rum", "winter", "unlisted-ingredient"]
+  },
+  {
+    "id": "mulled-wine",
+    "name": "Mulled Wine",
+    "template": "hot",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "red-wine-dry", "amount": 120, "unit": "ml" },
+      { "ingredientId": "brandy", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-peel", "amount": 1, "unit": "peel" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "cinnamon-stick",
+    "description": "Warm, spiced wine. The smell of Christmas markets.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.6,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "hot", "wine", "winter"]
+  },
+  {
+    "id": "grog",
+    "name": "Grog",
+    "template": "hot",
+    "category": "classic",
+    "origin": {
+      "year": 1740,
+      "creator": "Admiral Edward Vernon"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sugar-demerara", "amount": 15, "unit": "ml" },
+      { "ingredientId": "water-hot", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "irish-coffee-mug",
+    "ice": "none",
+    "garnish": "lime-wheel",
+    "description": "The Royal Navy ration. Rum, water, lime, and sugar.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "hot", "rum", "winter"]
+  },
+  {
+    "id": "b-52",
+    "name": "B-52",
+    "template": "shot",
+    "category": "party",
+    "origin": {
+      "year": 1977,
+      "place": "Banff, Canada"
+    },
+    "spec": [
+      { "ingredientId": "coffee-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cream-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grand-marnier", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "layer",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "The most famous layered shot. Coffee, cream, and orange.",
+    "flavorProfile": {
+      "sweet": 0.9,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.5,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "layered", "iba-new-era"]
+  },
+  {
+    "id": "kamikaze-shot",
+    "name": "Kamikaze (Shot)",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 20, "unit": "ml" },
+      { "ingredientId": "triple-sec", "amount": 20, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 20, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Vodka, lime, and orange liqueur. Tart and bracing.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.7,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "vodka", "sour"]
+  },
+  {
+    "id": "lemon-drop-shot",
+    "name": "Lemon Drop (Shot)",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "sugar-white",
+    "description": "Sweet, sour, and served with a sugared lemon wedge.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.9,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "vodka", "sour"]
+  },
+  {
+    "id": "buttery-nipple",
+    "name": "Buttery Nipple",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "butterscotch-schnapps", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cream-liqueur", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "layer",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Butterscotch and Irish Cream. Pure candy.",
+    "flavorProfile": {
+      "sweet": 0.9,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.6,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "dessert", "layered"]
+  },
+  {
+    "id": "jagerbomb",
+    "name": "Jägerbomb",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "jagermeister", "amount": 30, "unit": "ml" },
+      { "ingredientId": "energy-drink", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "none",
+    "description": "A shot of Jäger dropped into energy drink. The fuel of college parties.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.2,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.4,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "herbal", "high-energy"]
+  },
+  {
+    "id": "irish-car-bomb",
+    "name": "Irish Car Bomb",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "stout-beer", "amount": 180, "unit": "ml" },
+      { "ingredientId": "cream-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "irish-whiskey", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "none",
+    "garnish": "none",
+    "description": "A shot of whiskey and cream dropped into stout. Drink immediately before it curdles.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.2,
+      "creamy": 0.3,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "beer", "unlisted-ingredient"]
+  },
+  {
+    "id": "green-tea-shot",
+    "name": "Green Tea Shot",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "irish-whiskey", "amount": 15, "unit": "ml" },
+      { "ingredientId": "peach-schnapps", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "Tastes like sweet green tea, but contains none. Dangerous and popular.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["party", "shot", "whiskey", "fruity"]
+  },
+  {
+    "id": "pickleback",
+    "name": "Pickleback",
+    "template": "shot",
+    "category": "party",
+    "spec": [
+      { "ingredientId": "irish-whiskey", "amount": 45, "unit": "ml" },
+      { "ingredientId": "pickle-brine", "amount": 45, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "shot-glass",
+    "ice": "none",
+    "garnish": "none",
+    "description": "A shot of whiskey chased by pickle brine. It sounds wrong, but it works.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["party", "shot", "savory"]
+  }
+]

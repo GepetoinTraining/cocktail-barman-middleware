@@ -1,0 +1,982 @@
+[
+  {
+    "id": "gin-and-tonic",
+    "name": "Gin & Tonic",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1857,
+      "place": "India"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "tonic-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wheel",
+    "description": "The quintessential highball. Botanicals meet quinine in perfect harmony.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.1,
+      "bitter": 0.4,
+      "boozy": 0.2,
+      "botanical": 0.6,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "highball", "refreshing", "british"]
+  },
+  {
+    "id": "vodka-soda",
+    "name": "Vodka Soda",
+    "template": "highball",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Clean, crisp, and low-calorie. The minimalist's choice.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "highball", "low-calorie"]
+  },
+  {
+    "id": "cuba-libre",
+    "name": "Cuba Libre",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-light", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cola", "amount": 120, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "More than Rum & Coke. The lime juice bridges the gap between spirit and soda.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.1,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "highball", "iba-contemporary"]
+  },
+  {
+    "id": "whiskey-highball",
+    "name": "Whiskey Highball",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "place": "Japan"
+    },
+    "spec": [
+      { "ingredientId": "japanese-whisky", "amount": 45, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 135, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "Precision in a glass. High-quality whisky, super-carbonated soda, and perfect ice.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "highball", "japanese"]
+  },
+  {
+    "id": "scotch-and-soda",
+    "name": "Scotch & Soda",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-twist",
+    "description": "The gentleman's refresher. Soda opens up the malt and grain aromas.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "highball"]
+  },
+  {
+    "id": "moscow-mule",
+    "name": "Moscow Mule",
+    "template": "highball",
+    "category": "modern",
+    "origin": {
+      "year": 1941,
+      "place": "Los Angeles, USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "copper-mug",
+    "ice": "crushed",
+    "garnish": "lime-wedge",
+    "description": "The drink that sold vodka to America. Spicy ginger, tart lime, and ice cold copper.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "highball", "spicy", "iba-contemporary"]
+  },
+  {
+    "id": "dark-and-stormy",
+    "name": "Dark 'n' Stormy",
+    "template": "highball",
+    "category": "modern",
+    "origin": {
+      "place": "Bermuda"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Rich dark rum floating on spicy ginger beer. The national drink of Bermuda.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.4,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["modern", "rum", "highball", "spicy", "iba-contemporary"]
+  },
+  {
+    "id": "kentucky-mule",
+    "name": "Kentucky Mule",
+    "template": "highball",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "copper-mug",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "Bourbon adds vanilla and oak notes that stand up well to the ginger.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.4,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "highball", "spicy"]
+  },
+  {
+    "id": "mexican-mule",
+    "name": "Mexican Mule",
+    "template": "highball",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "copper-mug",
+    "ice": "crushed",
+    "garnish": "jalapeno",
+    "description": "Tequila and ginger are a natural pairing. Often spiced up with jalapeño.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.5,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "tequila", "highball", "spicy", "unlisted-ingredient"]
+  },
+  {
+    "id": "horses-neck",
+    "name": "Horse's Neck",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1890,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 60, "unit": "ml" },
+      { "ingredientId": "ginger-ale", "amount": 120, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "Famous for its garnish: the entire peel of a lemon spiraled inside the glass.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "brandy", "highball", "iba-contemporary"]
+  },
+  {
+    "id": "presbyterian",
+    "name": "Presbyterian",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "ginger-ale", "amount": 60, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lemon-twist",
+    "description": "Half soda, half ginger ale. A lighter, less sweet way to enjoy whiskey and ginger.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "highball"]
+  },
+  {
+    "id": "seven-and-seven",
+    "name": "Seven & Seven",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1970,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "whiskey-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-lime-soda", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Seagram's 7 and 7 Up. A mid-century American staple.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "highball", "party", "unlisted-ingredient"]
+  },
+  {
+    "id": "jack-and-coke",
+    "name": "Jack & Coke",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "tennessee-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cola", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "none",
+    "description": "The rock and roll highball. Smoky, sweet, and reliable.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.3,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "highball", "party"]
+  },
+  {
+    "id": "greyhound",
+    "name": "Greyhound",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1945
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "grapefruit-slice",
+    "description": "Vodka and grapefruit. Tart and simple.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity"]
+  },
+  {
+    "id": "salty-dog",
+    "name": "Salty Dog",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "salt",
+    "description": "A Greyhound with a salted rim. The salt suppresses bitterness and enhances the citrus.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity"]
+  },
+  {
+    "id": "cape-codder",
+    "name": "Cape Codder",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1945,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cranberry-juice", "amount": 120, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Vodka Cranberry. The unofficial drink of Massachusetts.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity"]
+  },
+  {
+    "id": "madras",
+    "name": "Madras",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cranberry-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "A Cape Codder softened with orange juice. Bright and easy-drinking.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity"]
+  },
+  {
+    "id": "bay-breeze",
+    "name": "Bay Breeze",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cranberry-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "pineapple-wedge",
+    "description": "Also known as the Hawaiian Sea Breeze. Tropical and sweet.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "tropical"]
+  },
+  {
+    "id": "sea-breeze",
+    "name": "Sea Breeze",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cranberry-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wedge",
+    "description": "Cranberry and grapefruit. A drier, tarter highball for summer.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity", "iba-contemporary"]
+  },
+  {
+    "id": "screwdriver",
+    "name": "Screwdriver",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1940
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "Vodka and Orange Juice. Allegedly named by engineers stirring it with screwdrivers.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "highball", "fruity"]
+  },
+  {
+    "id": "tequila-sunrise",
+    "name": "Tequila Sunrise",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1970,
+      "place": "California, USA",
+      "creator": "Bobby Lozoff"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "cherry-maraschino",
+    "description": "The grenadine sinks to create the sunrise effect. The 70s in a glass.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "tequila", "highball", "fruity", "iba-contemporary"]
+  },
+  {
+    "id": "harvey-wallbanger",
+    "name": "Harvey Wallbanger",
+    "template": "highball",
+    "category": "classic",
+    "origin": {
+      "year": 1950,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 120, "unit": "ml" },
+      { "ingredientId": "galliano", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "A Screwdriver with a float of Galliano. Vanilla and anise notes add complexity.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.2,
+      "citrus": 0.6,
+      "fruity": 0.4,
+      "herbal": 0.2,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "vodka", "highball", "fruity", "disco-era"]
+  },
+  {
+    "id": "bocce-ball",
+    "name": "Bocce Ball",
+    "template": "highball",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "amaretto", "amount": 60, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "Amaretto and orange juice. Sweet, nutty, and vibrant.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.8,
+      "floral": 0.0
+    },
+    "tags": ["classic", "liqueur", "highball", "nutty"]
+  },
+  {
+    "id": "aperol-spritz",
+    "name": "Aperol Spritz",
+    "template": "spritz",
+    "category": "modern",
+    "origin": {
+      "place": "Venice, Italy"
+    },
+    "spec": [
+      { "ingredientId": "aperol", "amount": 60, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 90, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "3-2-1. Prosecco, Aperol, Soda. The ultimate sunset drink.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.3,
+      "boozy": 0.2,
+      "botanical": 0.2,
+      "citrus": 0.5,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "spritz", "low-abv", "italian", "iba-new-era"]
+  },
+  {
+    "id": "campari-spritz",
+    "name": "Campari Spritz",
+    "template": "spritz",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "campari", "amount": 60, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 90, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "orange-slice",
+    "description": "The grown-up Spritz. More bitter and assertive than Aperol.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.2,
+      "bitter": 0.6,
+      "boozy": 0.3,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.4,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "spritz", "low-abv", "italian"]
+  },
+  {
+    "id": "hugo-spritz",
+    "name": "Hugo Spritz",
+    "template": "spritz",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "place": "South Tyrol, Italy"
+    },
+    "spec": [
+      { "ingredientId": "st-germain", "amount": 30, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 120, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "lime-wheel",
+    "description": "Elderflower, mint, and bubbles. Fresh, floral, and alpine.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.4,
+      "herbal": 0.4,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.9
+    },
+    "tags": ["modern", "spritz", "low-abv", "floral"]
+  },
+  {
+    "id": "st-germain-spritz",
+    "name": "St-Germain Spritz",
+    "template": "spritz",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "st-germain", "amount": 60, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 90, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "lemon-twist",
+    "description": "A classic Spritz structure using elderflower liqueur as the base.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.4,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.9
+    },
+    "tags": ["modern", "spritz", "low-abv", "floral"]
+  },
+  {
+    "id": "limoncello-spritz",
+    "name": "Limoncello Spritz",
+    "template": "spritz",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "limoncello", "amount": 60, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 90, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "lemon-wheel",
+    "description": "The Amalfi Coast in a glass. Sweet lemon liqueur cut with dry bubbles.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.9,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "spritz", "low-abv", "citrus"]
+  },
+  {
+    "id": "veneziano-spritz",
+    "name": "Veneziano Spritz",
+    "template": "spritz",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "Venice, Italy"
+    },
+    "spec": [
+      { "ingredientId": "select-aperitivo", "amount": 60, "unit": "ml" },
+      { "ingredientId": "prosecco", "amount": 90, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "wine-glass",
+    "ice": "cubed",
+    "garnish": "olive",
+    "description": "The authentic Venetian serve using Select Aperitivo. More balanced than Aperol, less bitter than Campari.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.4,
+      "boozy": 0.2,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "spritz", "low-abv", "italian", "unlisted-ingredient"]
+  }
+]

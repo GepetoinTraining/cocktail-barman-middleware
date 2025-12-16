@@ -1,0 +1,382 @@
+[
+  {
+    "id": "revolver",
+    "name": "Revolver",
+    "template": "old-fashioned",
+    "category": "modern",
+    "origin": {
+      "year": 2004,
+      "place": "San Francisco, USA",
+      "creator": "Jon Santer"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A modern classic that plays on the affinity between bourbon and coffee.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "old-fashioned", "coffee"]
+  },
+  {
+    "id": "black-manhattan",
+    "name": "Black Manhattan",
+    "template": "manhattan",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "place": "San Francisco, USA",
+      "creator": "Todd Smith"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "amaro-averna", "amount": 30, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Averna replaces vermouth for a darker, caramel-heavy riff on the classic.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.4,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "manhattan", "amaro", "bittersweet", "iba-new-era"]
+  },
+  {
+    "id": "toronto",
+    "name": "Toronto",
+    "template": "old-fashioned",
+    "category": "classic",
+    "origin": {
+      "year": 1922,
+      "place": "Toronto, Canada"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "fernet-branca", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "Rye and Fernet. Dry, herbal, and unapologetically bold.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.5,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.7,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "old-fashioned", "bitter", "herbal"]
+  },
+  {
+    "id": "de-la-louisiane",
+    "name": "De La Louisiane",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1937,
+      "place": "New Orleans, USA",
+      "creator": "Stanley Clisby Arthur"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 15, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 3, "unit": "dash" },
+      { "ingredientId": "peychauds-bitters", "amount": 3, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "The decadent sibling of the Vieux Carré. Herbal, sweet, and rich.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.3,
+      "citrus": 0.0,
+      "fruity": 0.2,
+      "herbal": 0.6,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "whiskey", "manhattan", "new-orleans", "herbal"]
+  },
+  {
+    "id": "vieux-carre",
+    "name": "Vieux Carré",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1938,
+      "place": "New Orleans, USA",
+      "creator": "Walter Bergeron"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cognac", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 5, "unit": "ml" },
+      { "ingredientId": "peychauds-bitters", "amount": 2, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "Named for the French Quarter. A complex split-base classic of New Orleans.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.3,
+      "herbal": 0.4,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "brandy", "manhattan", "new-orleans", "iba-unforgettable"]
+  },
+  {
+    "id": "remember-the-maine",
+    "name": "Remember the Maine",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1939,
+      "place": "Havana/New York",
+      "creator": "Charles H. Baker"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cherry-heering", "amount": 10, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A Manhattan with a backbone of cherry and absinthe.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.0,
+      "fruity": 0.3,
+      "herbal": 0.3,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "cherry"]
+  },
+  {
+    "id": "brooklyn",
+    "name": "Brooklyn",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1908,
+      "place": "New York, USA",
+      "creator": "Jacob Grohusko"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "amer-picon", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "The drier, funkier cousin of the Manhattan. Often spun off into neighborhood variations.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.3,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "manhattan", "unlisted-ingredient"]
+  },
+  {
+    "id": "red-hook",
+    "name": "Red Hook",
+    "template": "manhattan",
+    "category": "modern",
+    "origin": {
+      "year": 2003,
+      "place": "New York, USA",
+      "creator": "Vincenzo Errico"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "punt-e-mes", "amount": 15, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A Brooklyn riff that strips it down to the essentials. Bitter, sweet, and strong.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.5,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "manhattan", "bitter", "brooklyn-variant"]
+  },
+  {
+    "id": "little-italy",
+    "name": "Little Italy",
+    "template": "manhattan",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "place": "New York, USA",
+      "creator": "Audrey Saunders"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cynar", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Cynar replaces the bitters and some vermouth for an earthy, savory finish.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.4,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.6,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "whiskey", "manhattan", "amaro", "brooklyn-variant"]
+  },
+  {
+    "id": "greenpoint",
+    "name": "Greenpoint",
+    "template": "manhattan",
+    "category": "modern",
+    "origin": {
+      "year": 2006,
+      "place": "New York, USA",
+      "creator": "Michael McIlroy"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "chartreuse-yellow", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Yellow Chartreuse adds a honeyed, herbal brightness to the Manhattan structure.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "whiskey", "manhattan", "herbal", "brooklyn-variant"]
+  }
+]

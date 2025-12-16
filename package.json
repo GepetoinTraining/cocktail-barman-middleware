@@ -1,0 +1,32 @@
+{
+  "scripts": {
+    "merge": "bun run scripts/merge-batches.ts",
+    "validate": "bun run scripts/validate-refs.ts",
+    "extract": "bun run scripts/extract-ingredients.ts",
+    "generate-seed": "bun run scripts/generate-seed.ts",
+    "pipeline": "bun run merge && bun run extract && bun run validate && bun run generate-seed",
+    "seed": "bun run src/db/seed.ts",
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run start.ts",
+    "start:api": "bun run server.ts",
+    "start:old": "bun run src/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "bun run src/db/seed.ts"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.5",
+    "@libsql/client": "^0.14.0",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.38.0",
+    "hono": "^4.11.1",
+    "nanoid": "^5.1.6",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.0",
+    "@types/bun": "latest"
+  }
+}

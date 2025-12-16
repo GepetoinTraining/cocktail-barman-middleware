@@ -1,0 +1,500 @@
+[
+  {
+    "id": "pina-colada",
+    "name": "Piña Colada",
+    "template": "tiki",
+    "category": "classic",
+    "origin": {
+      "year": 1954,
+      "place": "San Juan, Puerto Rico",
+      "creator": "Ramón \"Monchito\" Marrero"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "cream-of-coconut", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "hurricane",
+    "ice": "crushed",
+    "garnish": "pineapple-wedge",
+    "description": "If you like getting caught in the rain. The definition of tropical relaxation.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.8,
+      "nutty": 0.5,
+      "floral": 0.0
+    },
+    "tags": ["classic", "rum", "tropical", "creamy", "iba-contemporary"]
+  },
+  {
+    "id": "blue-hawaiian",
+    "name": "Blue Hawaiian",
+    "template": "tiki",
+    "category": "modern",
+    "origin": {
+      "year": 1957,
+      "place": "Hawaii, USA",
+      "creator": "Harry Yee"
+    },
+    "spec": [
+      { "ingredientId": "rum-light", "amount": 45, "unit": "ml" },
+      { "ingredientId": "curacao-blue", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cream-of-coconut", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "hurricane",
+    "ice": "crushed",
+    "garnish": "cherry-maraschino",
+    "description": "Distinct from the Blue Hawaii. This one uses coconut cream for a teal, creamy finish.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.6,
+      "nutty": 0.4,
+      "floral": 0.0
+    },
+    "tags": ["modern", "rum", "tropical", "creamy", "blue"]
+  },
+  {
+    "id": "chi-chi",
+    "name": "Chi Chi",
+    "template": "tiki",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "cream-of-coconut", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "hurricane",
+    "ice": "crushed",
+    "garnish": "pineapple-wedge",
+    "description": "A Piña Colada made with vodka. Macadamia nut liqueur is a common addition.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.8,
+      "nutty": 0.5,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "tropical", "creamy"]
+  },
+  {
+    "id": "suffering-bastard",
+    "name": "Suffering Bastard",
+    "template": "highball",
+    "category": "tiki",
+    "origin": {
+      "year": 1942,
+      "place": "Cairo, Egypt",
+      "creator": "Joe Scialom"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "brandy", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" },
+      { "ingredientId": "ginger-beer", "amount": 120, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "mint-fresh",
+    "description": "A WWII hangover cure. Gin and brandy fighting it out with spicy ginger.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.6,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "gin", "brandy", "spicy", "iba-new-era"]
+  },
+  {
+    "id": "cobras-fang",
+    "name": "Cobra's Fang",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1937,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-overproof", "amount": 45, "unit": "ml" },
+      { "ingredientId": "passion-fruit-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 15, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "blend",
+    "glass": "tiki-mug",
+    "ice": "crushed",
+    "garnish": "orange-twist",
+    "description": "Donn's mesmerizing blend of 151 proof rum and tropical fruits.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.1,
+      "citrus": 0.4,
+      "fruity": 0.5,
+      "herbal": 0.2,
+      "spicy": 0.3,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "rum", "strong", "spicy"]
+  },
+  {
+    "id": "pearl-diver",
+    "name": "Pearl Diver",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1937,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-gold", "amount": 45, "unit": "ml" },
+      { "ingredientId": "rum-demerara", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "butter-batter", "amount": 15, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cinnamon-syrup", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "pimento-dram", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "cocktail",
+    "ice": "crushed",
+    "garnish": "flower-edible",
+    "description": "Famous for its Gardenia Mix (butter, honey, spices). Silky, savory, and complex.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.4,
+      "smoky": 0.1,
+      "creamy": 0.4,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "rum", "complex", "savory", "gardenia-mix"]
+  },
+  {
+    "id": "missionarys-downfall",
+    "name": "Missionary's Downfall",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1937,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 45, "unit": "ml" },
+      { "ingredientId": "brandy-peach", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 45, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 12, "unit": "leaf" }
+    ],
+    "technique": "blend",
+    "glass": "coupe",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "A green smoothie that gets you drunk. Cooling, minty, and light.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.5,
+      "herbal": 0.8,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "mint", "blended", "unlisted-ingredient"]
+  },
+  {
+    "id": "port-light",
+    "name": "Port Light",
+    "template": "sour",
+    "category": "tiki",
+    "origin": {
+      "year": 1960,
+      "place": "Ohio, USA",
+      "creator": "Sandro Conti"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "passion-fruit-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "cherry-maraschino",
+    "description": "A rare whiskey Tiki drink. A Whiskey Sour dressed in a Hawaiian shirt.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "whiskey", "sour", "fruity"]
+  },
+  {
+    "id": "halekulani",
+    "name": "Halekulani",
+    "template": "sour",
+    "category": "tiki",
+    "origin": {
+      "year": 1930,
+      "place": "Hawaii, USA"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "pineapple-wedge",
+    "description": "Named after the famous hotel. Bourbon softened by a trio of fruits.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["tiki", "whiskey", "fruity"]
+  },
+  {
+    "id": "boo-loo",
+    "name": "Boo Loo",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1960
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 90, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "hurricane",
+    "ice": "crushed",
+    "garnish": "pineapple-wedge",
+    "description": "Often served in a hollowed-out pineapple. Rich, honeyed, and voluminous.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.3,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "rum", "fruity", "party"]
+  },
+  {
+    "id": "dr-funk",
+    "name": "Dr. Funk",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1880,
+      "place": "Samoa",
+      "creator": "Dr. Bernard Funk"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 15, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "lime-wheel",
+    "description": "Originally a medicinal tonic. A heavy dose of absinthe makes it distinctly herbal.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.2,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.6,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "herbal", "absinthe"]
+  },
+  {
+    "id": "humuhumunukunukuapuaa",
+    "name": "Humuhumunukunukuapua'a",
+    "template": "sour",
+    "category": "tiki",
+    "origin": {
+      "year": 1998,
+      "place": "Hawaii, USA",
+      "creator": "Marcovaldo Dionysos"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" },
+      { "ingredientId": "peychauds-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "pineapple-leaf",
+    "description": "Named after the state fish of Hawaii. A gin-based tropical sour with almond notes.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.4,
+      "citrus": 0.5,
+      "fruity": 0.5,
+      "herbal": 0.1,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.4,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "gin", "modern", "nutty", "tropical"]
+  },
+  {
+    "id": "latitude-29",
+    "name": "Latitude 29",
+    "template": "tiki",
+    "category": "modern",
+    "origin": {
+      "year": 2000,
+      "creator": "Jeff \"Beachbum\" Berry"
+    },
+    "spec": [
+      { "ingredientId": "rum-demerara", "amount": 45, "unit": "ml" },
+      { "ingredientId": "passion-fruit-puree", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "vanilla-syrup", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "orange-twist",
+    "description": "The signature drink of the modern Tiki revival. Vanilla and passion fruit elevate the dark rum.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "tiki", "rum", "fruity"]
+  }
+]

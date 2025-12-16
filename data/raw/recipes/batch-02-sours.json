@@ -1,0 +1,635 @@
+[
+  {
+    "id": "hotel-nacional",
+    "name": "Hotel Nacional",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 45, "unit": "ml" },
+      { "ingredientId": "liqueur-apricot", "amount": 15, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-wheel",
+    "description": "The sophisticated cousin of the Daiquiri. Apricot and pineapple add tropical depth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "rum", "sour", "cuban", "unlisted-ingredient"]
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1967,
+      "place": "California, USA",
+      "creator": "J. \"Popo\" Galsini"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 37.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "passion-fruit-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "blend",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A rare gin-based Tiki classic. Tart, fruity, and incredibly complex.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.4,
+      "citrus": 0.5,
+      "fruity": 0.8,
+      "herbal": 0.2,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.2,
+      "floral": 0.3
+    },
+    "tags": ["tiki", "gin", "sour", "tropical"]
+  },
+  {
+    "id": "ancient-mariner",
+    "name": "Ancient Mariner",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1994,
+      "creator": "Jeff \"Beachbum\" Berry"
+    },
+    "spec": [
+      { "ingredientId": "rum-demerara", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "allspice-dram", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "Rich rums meet the bite of allspice and grapefruit. A modern tiki essential.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.4,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["tiki", "rum", "sour", "spicy"]
+  },
+  {
+    "id": "three-dots-and-a-dash",
+    "name": "Three Dots and a Dash",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1940,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-rhum-agricole", "amount": 45, "unit": "ml" },
+      { "ingredientId": "rum-aged", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "allspice-dram", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "blend",
+    "glass": "tiki-mug",
+    "ice": "crushed",
+    "garnish": "cherry-maraschino",
+    "description": "Morse code for Victory (V). A spicy, honeyed rum punch.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.6,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "sour", "spicy", "wwii", "unlisted-ingredient"]
+  },
+  {
+    "id": "painkiller",
+    "name": "Painkiller",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1970,
+      "place": "British Virgin Islands"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 120, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cream-of-coconut", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "nutmeg",
+    "description": "A Piña Colada with a college degree. Rich, creamy, and dangerously drinkable.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.8,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.8,
+      "nutty": 0.4,
+      "floral": 0.0
+    },
+    "tags": ["tiki", "rum", "tropical", "creamy", "unlisted-ingredient"]
+  },
+  {
+    "id": "mai-tai",
+    "name": "Mai Tai",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1944,
+      "place": "California, USA",
+      "creator": "Trader Vic"
+    },
+    "spec": [
+      { "ingredientId": "rum-aged", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "curacao-orange", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "rich-simple-syrup", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "The King of Tiki. 'Mai Tai-Roa Aé' means 'Out of this world' in Tahitian.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.1,
+      "nutty": 0.4,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "sour", "nutty", "iba-contemporary"]
+  },
+  {
+    "id": "zombie",
+    "name": "Zombie",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1934,
+      "place": "California, USA",
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-gold", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-overproof", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 5, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "blend",
+    "glass": "tiki-mug",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "The drink that started it all. Limit two per customer.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.9,
+      "botanical": 0.2,
+      "citrus": 0.5,
+      "fruity": 0.4,
+      "herbal": 0.3,
+      "spicy": 0.5,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "rum", "strong", "spicy", "iba-contemporary"]
+  },
+  {
+    "id": "navy-grog",
+    "name": "Navy Grog",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1941,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-light", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-demerara", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 30, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cone",
+    "garnish": "lime-wheel",
+    "description": "A heavy-hitting blend of three rums, honey, and citrus. Traditionally served with an ice cone.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.2,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "strong", "honey"]
+  },
+  {
+    "id": "hurricane",
+    "name": "Hurricane",
+    "template": "tiki",
+    "category": "classic",
+    "origin": {
+      "year": 1940,
+      "place": "New Orleans, USA",
+      "creator": "Pat O'Brien"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 60, "unit": "ml" },
+      { "ingredientId": "rum-light", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "passion-fruit-syrup", "amount": 30, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "hurricane",
+    "ice": "crushed",
+    "garnish": "orange-wheel",
+    "description": "The storm of New Orleans. Fruity, red, and deceptively strong.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["tiki", "rum", "new-orleans", "fruity"]
+  },
+  {
+    "id": "singapore-sling",
+    "name": "Singapore Sling",
+    "template": "tiki",
+    "category": "classic",
+    "origin": {
+      "year": 1915,
+      "place": "Singapore",
+      "creator": "Ngiam Tong Boon"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "cherry-heering", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 120, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 10, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "pineapple-wedge",
+    "description": "The Raffles Hotel original. A complex, fruity gin punch.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.3,
+      "citrus": 0.4,
+      "fruity": 0.8,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "tropical", "fruity", "iba-contemporary"]
+  },
+  {
+    "id": "scorpion-bowl",
+    "name": "Scorpion",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1946,
+      "creator": "Trader Vic"
+    },
+    "spec": [
+      { "ingredientId": "rum-light", "amount": 30, "unit": "ml" },
+      { "ingredientId": "brandy", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "tiki-mug",
+    "ice": "crushed",
+    "garnish": "flower-edible",
+    "description": "A communal classic. Rum and brandy create a potent base for citrus and almonds.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.5,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "brandy", "party"]
+  },
+  {
+    "id": "fog-cutter",
+    "name": "Fog Cutter",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "creator": "Trader Vic"
+    },
+    "spec": [
+      { "ingredientId": "rum-light", "amount": 30, "unit": "ml" },
+      { "ingredientId": "brandy", "amount": 15, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sherry-oloroso", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "A 'kitchen sink' tiki drink. The sherry float is non-negotiable.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.6,
+      "botanical": 0.2,
+      "citrus": 0.6,
+      "fruity": 0.3,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.5,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "strong", "complex", "sherry-float"]
+  },
+  {
+    "id": "test-pilot",
+    "name": "Test Pilot",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1941,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "rum-light", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "blend",
+    "glass": "coupe",
+    "ice": "crushed",
+    "garnish": "cherry-maraschino",
+    "description": "The predecessor to the Jet Pilot. Anise and citrus dominate.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.3,
+      "citrus": 0.6,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["tiki", "rum", "anise", "complex"]
+  },
+  {
+    "id": "jet-pilot",
+    "name": "Jet Pilot",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1958,
+      "place": "California, USA"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rum-overproof", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "rum-gold", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cinnamon-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "falernum", "amount": 15, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "blend",
+    "glass": "tiki-mug",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "A fast, aggressive version of the Test Pilot. Spicy, strong, and distinct.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.3,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.6,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["tiki", "rum", "strong", "spicy"]
+  },
+  {
+    "id": "151-swizzle",
+    "name": "151 Swizzle",
+    "template": "tiki",
+    "category": "tiki",
+    "origin": {
+      "year": 1940,
+      "creator": "Donn Beach"
+    },
+    "spec": [
+      { "ingredientId": "rum-overproof", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "swizzle",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "cinnamon-stick",
+    "description": "Nuclear fuel in a glass. Simple but devastatingly effective.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.4,
+      "bitter": 0.2,
+      "boozy": 0.9,
+      "botanical": 0.2,
+      "citrus": 0.4,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["tiki", "rum", "strong", "simple"]
+  },
+  {
+    "id": "queens-park-swizzle",
+    "name": "Queen's Park Swizzle",
+    "template": "tiki",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "Trinidad"
+    },
+    "spec": [
+      { "ingredientId": "rum-demerara", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 8, "unit": "leaf" },
+      { "ingredientId": "angostura-bitters", "amount": 4, "unit": "dash" }
+    ],
+    "technique": "swizzle",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "Trinidad's answer to the Mojito. Dark rum, mint, and a heavy crown of bitters.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.3,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.2,
+      "herbal": 0.7,
+      "spicy": 0.2,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "rum", "swizzle", "trinidad", "herbal"]
+  }
+]

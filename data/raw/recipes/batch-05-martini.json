@@ -1,0 +1,837 @@
+[
+  {
+    "id": "dry-martini",
+    "name": "Dry Martini",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The archetype. Cold, clear, and crisp. The ratio varies, but this is the modern standard.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.8,
+      "botanical": 0.7,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini", "dry", "iba-unforgettable"]
+  },
+  {
+    "id": "wet-martini",
+    "name": "Wet Martini",
+    "template": "martini",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "olive",
+    "description": "More vermouth means more herbal complexity and a softer finish.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.6,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "martini", "low-abv"]
+  },
+  {
+    "id": "vodka-martini",
+    "name": "Vodka Martini",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1950,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "olive",
+    "description": "Bond's choice. Clean, bracing, and famously shaken.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.1,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "martini", "dry"]
+  },
+  {
+    "id": "gibson",
+    "name": "Gibson",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1908,
+      "place": "San Francisco, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "onion-cocktail",
+    "description": "A Martini with a pickled onion. The savory brine transforms the drink entirely.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.1,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.7,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini", "savory", "unlisted-ingredient"]
+  },
+  {
+    "id": "dirty-martini",
+    "name": "Dirty Martini",
+    "template": "martini",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" },
+      { "ingredientId": "olive-brine", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "olive",
+    "description": "Salty, savory, and controversial. The brine adds texture and salinity.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.1,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "martini", "savory", "iba-contemporary"]
+  },
+  {
+    "id": "perfect-martini",
+    "name": "Perfect Martini",
+    "template": "martini",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "'Perfect' refers to equal parts sweet and dry vermouth. A balanced, slightly sweeter riff.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.7,
+      "botanical": 0.6,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini"]
+  },
+  {
+    "id": "martinez",
+    "name": "Martinez",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1884,
+      "place": "USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "gin-old-tom", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The missing link between the Manhattan and the Martini. Sweet, malty, and complex.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.5,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini", "sweet", "iba-unforgettable"]
+  },
+  {
+    "id": "vesper",
+    "name": "Vesper",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1953,
+      "place": "London, UK",
+      "creator": "Ian Fleming"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "vodka", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lillet-blanc", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Three measures of Gordon's, one of vodka, half a measure of Kina Lillet. Shake it very well.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.9,
+      "botanical": 0.5,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "vodka", "martini", "strong", "iba-contemporary"]
+  },
+  {
+    "id": "kangaroo",
+    "name": "Kangaroo",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1940,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The original name for the Vodka Martini, before vodka conquered the West.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "martini"]
+  },
+  {
+    "id": "tuxedo",
+    "name": "Tuxedo No. 2",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-old-tom", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A complex, anise-laced martini variant. Aristocratic and refined.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.6,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "martini", "herbal", "iba-unforgettable"]
+  },
+  {
+    "id": "turf-club",
+    "name": "Turf Club",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1884,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-old-tom", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 5, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Similar to the Tuxedo, but often drier. A racetrack classic.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.6,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini"]
+  },
+  {
+    "id": "astoria",
+    "name": "Astoria",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A wet martini heavily accented with orange bitters.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.6,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini"]
+  },
+  {
+    "id": "bronx",
+    "name": "Bronx",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A Perfect Martini with orange juice. The first cocktail to use juice as a mixer.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.1,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.4,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "martini", "fruity"]
+  },
+  {
+    "id": "income-tax",
+    "name": "Income Tax",
+    "template": "martini",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A Bronx with bitters. It bites a little harder, like its namesake.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.1,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.5,
+      "citrus": 0.4,
+      "fruity": 0.2,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "gin", "martini"]
+  },
+  {
+    "id": "allies",
+    "name": "Allies",
+    "template": "martini",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "kummel", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A Wet Martini accented with caraway-flavored Kummel.",
+    "flavorProfile": {
+      "sweet": 0.2,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.6,
+      "botanical": 0.5,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.4,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "gin", "martini", "unlisted-ingredient"]
+  },
+  {
+    "id": "chrysanthemum",
+    "name": "Chrysanthemum",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1916,
+      "place": "New York, USA",
+      "creator": "Hugo Ensslin"
+    },
+    "spec": [
+      { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 30, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 3, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "A low-ABV classic. Floral, herbal, and surprisingly robust without a base spirit.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.4,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.8,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.6
+    },
+    "tags": ["classic", "low-abv", "vermouth", "herbal"]
+  },
+  {
+    "id": "bamboo",
+    "name": "Bamboo",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1890,
+      "place": "Japan",
+      "creator": "Louis Eppinger"
+    },
+    "spec": [
+      { "ingredientId": "sherry-fino", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Created in Yokohama. A delicate, saline, and nutty aperitif.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.4,
+      "floral": 0.2
+    },
+    "tags": ["classic", "low-abv", "sherry", "japanese-origin"]
+  },
+  {
+    "id": "adonis",
+    "name": "Adonis",
+    "template": "martini",
+    "category": "classic",
+    "origin": {
+      "year": 1884,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "sherry-fino", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "Named after the Broadway show. Richer than the Bamboo, with sweet vermouth providing body.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.2,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.4,
+      "floral": 0.1
+    },
+    "tags": ["classic", "low-abv", "sherry"]
+  },
+  {
+    "id": "sherry-cobbler",
+    "name": "Sherry Cobbler",
+    "template": "low-abv",
+    "category": "classic",
+    "origin": {
+      "year": 1830,
+      "place": "USA"
+    },
+    "spec": [
+      { "ingredientId": "sherry-amontillado", "amount": 90, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-slice", "amount": 2, "unit": "slice" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "crushed",
+    "garnish": "mint-fresh",
+    "description": "The drink that popularized the straw. Low ABV, refreshing, and infinitely crushable.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.1,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.5,
+      "floral": 0.0
+    },
+    "tags": ["classic", "low-abv", "sherry", "summer", "unlisted-ingredient"]
+  },
+  {
+    "id": "fifty-fifty-martini",
+    "name": "Fifty-Fifty Martini",
+    "template": "martini",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Equal parts gin and dry vermouth. Lower ABV, easier to drink, and historically accurate to the 1900s.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "gin", "martini", "equal-parts"]
+  },
+  {
+    "id": "reverse-martini",
+    "name": "Reverse Martini",
+    "template": "martini",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "dry-vermouth", "amount": 60, "unit": "ml" },
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Flips the ratio. Vermouth is the base, gin is the modifier. Perfect for lunch.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.5,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.7,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["modern", "gin", "martini", "low-abv"]
+  },
+  {
+    "id": "duke-martini",
+    "name": "Duke Martini",
+    "template": "martini",
+    "category": "modern",
+    "origin": {
+      "creator": "Salvatore Calabrese"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 90, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The Duke's Hotel method: Frozen gin, a rinse of vermouth, poured into a frozen glass. Viscous and deadly.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 1.0,
+      "botanical": 0.8,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "gin", "martini", "strong", "freezer-door"]
+  },
+  {
+    "id": "smoky-martini",
+    "name": "Smoky Martini",
+    "template": "martini",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "scotch-peated", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A Dry Martini with a rinse of Islay scotch instead of vermouth.",
+    "flavorProfile": {
+      "sweet": 0.0,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.9,
+      "botanical": 0.7,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.6,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "gin", "martini", "smoky"]
+  },
+  {
+    "id": "french-martini",
+    "name": "French Martini",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1980,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "chambord", "amount": 15, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 45, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "cocktail",
+    "ice": "none",
+    "garnish": "raspberry-fresh",
+    "description": "Not a martini, but a 90s icon. Sweet, fruity, and foamy.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.2,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "vodka", "fruity", "party", "iba-contemporary"]
+  }
+]

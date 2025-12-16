@@ -1,0 +1,496 @@
+[
+  {
+    "id": "manhattan-rye",
+    "name": "Manhattan (Rye)",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1870,
+      "place": "New York, USA",
+      "creator": "Manhattan Club"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "The spicy, robust original. Rye cuts through the sweetness of the vermouth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "iba-unforgettable"]
+  },
+  {
+    "id": "manhattan-bourbon",
+    "name": "Manhattan (Bourbon)",
+    "template": "manhattan",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A richer, mellower take on the classic. Vanilla notes from the bourbon shine through.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan"]
+  },
+  {
+    "id": "perfect-manhattan",
+    "name": "Perfect Manhattan",
+    "template": "manhattan",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Split vermouths create a lighter, more complex profile. 'Perfect' refers to the 50/50 vermouth split.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "manhattan", "dry"]
+  },
+  {
+    "id": "dry-manhattan",
+    "name": "Dry Manhattan",
+    "template": "manhattan",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "For those who prefer their whiskey cocktails lean and herbal.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.0,
+      "herbal": 0.5,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "manhattan", "dry"]
+  },
+  {
+    "id": "rob-roy",
+    "name": "Rob Roy",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1894,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A Manhattan made with Scotch. Malty, smoky, and sophisticated.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.0,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.3,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "scotch"]
+  },
+  {
+    "id": "bobby-burns",
+    "name": "Bobby Burns",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "UK"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 45, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A tribute to the Scottish poet. Herbal Benedictine bridges the malt and the wine.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.6,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.2,
+      "smoky": 0.2,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "manhattan", "herbal"]
+  },
+  {
+    "id": "blood-and-sand",
+    "name": "Blood and Sand",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1922,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cherry-heering", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orange-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "Named after the bullfighter movie. One of the few classic scotch cocktails with juice.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.2,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.1,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "fruity", "equal-parts"]
+  },
+  {
+    "id": "tipperary",
+    "name": "Tipperary",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1916,
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "irish-whiskey", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "Irish whiskey meets French herbal liqueur. A complex, singing classic.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.4,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.7,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "whiskey", "manhattan", "herbal", "iba-new-era"]
+  },
+  {
+    "id": "bijou",
+    "name": "Bijou",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1890,
+      "place": "New York, USA",
+      "creator": "Harry Johnson"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 30, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 30, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Diamond (gin), Ruby (vermouth), and Emerald (Chartreuse). A jewel of a cocktail.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.8,
+      "citrus": 0.1,
+      "fruity": 0.2,
+      "herbal": 0.9,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["classic", "gin", "manhattan", "herbal", "equal-parts"]
+  },
+  {
+    "id": "alaska",
+    "name": "Alaska",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1913,
+      "place": "South Carolina, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "chartreuse-yellow", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Cold as a glacier and just as bracing. Gin and Yellow Chartreuse are a natural fit.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.8,
+      "botanical": 0.6,
+      "citrus": 0.2,
+      "fruity": 0.0,
+      "herbal": 0.6,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["classic", "gin", "manhattan", "herbal"]
+  },
+  {
+    "id": "diamondback",
+    "name": "Diamondback",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1951,
+      "place": "Baltimore, USA"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 30, "unit": "ml" },
+      { "ingredientId": "applejack", "amount": 30, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-fresh",
+    "description": "A lethal mix from the Diamondback Lounge. Named after the rattlesnake for a reason.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.9,
+      "botanical": 0.3,
+      "citrus": 0.0,
+      "fruity": 0.3,
+      "herbal": 0.8,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "whiskey", "manhattan", "strong", "herbal", "unlisted-ingredient"]
+  },
+  {
+    "id": "preakness",
+    "name": "Preakness",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "Baltimore, USA"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 45, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "benedictine", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Baltimore's answer to the Manhattan. Benedictine adds a honeyed depth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.0,
+      "bitter": 0.1,
+      "boozy": 0.7,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.4,
+      "spicy": 0.3,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "herbal"]
+  },
+  {
+    "id": "algonquin",
+    "name": "Algonquin",
+    "template": "manhattan",
+    "category": "classic",
+    "origin": {
+      "place": "New York, USA"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A rare dry vermouth and rye classic, softened by pineapple.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.1,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.2,
+      "citrus": 0.1,
+      "fruity": 0.4,
+      "herbal": 0.2,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "manhattan", "fruity"]
+  },
+  {
+    "id": "blackthorn-irish",
+    "name": "Blackthorn (Irish)",
+    "template": "manhattan",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "irish-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 3, "unit": "dash" },
+      { "ingredientId": "angostura-bitters", "amount": 3, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "An Irish Manhattan with an absinthe kick. Dry, herbal, and sophisticated.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.3,
+      "citrus": 0.1,
+      "fruity": 0.1,
+      "herbal": 0.5,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "manhattan", "dry"]
+  }
+]

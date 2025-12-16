@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "daiquiri",
+    "name": "Daiquiri",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1898,
+      "place": "Daiquiri, Cuba",
+      "creator": "Jennings Cox"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-peel",
+    "description": "The delicate balance of rum, citrus, and sweet. The test of a bartender's skill.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.2,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "cuban", "rum", "sour", "iba-unforgettable"]
+  },
+  {
+    "id": "whiskey-sour",
+    "name": "Whiskey Sour",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1862,
+      "place": "USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 0.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Silky, tart, and substantial. The egg white provides texture while bitters add aromatic depth.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.2,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "sour", "egg-white", "iba-unforgettable"]
+  },
+  {
+    "id": "margarita",
+    "name": "Margarita",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1938,
+      "place": "Mexico"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "salt",
+    "description": "The most popular tequila cocktail in the world. Bright, refreshing, and saline.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.7,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.9,
+      "fruity": 0.2,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "mexican", "tequila", "sour", "iba-contemporary"]
+  },
+  {
+    "id": "sidecar",
+    "name": "Sidecar",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1922,
+      "place": "Paris/London"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "sugar-white",
+    "description": "The definition of a cognac sour. Dry, citrusy, and elegant.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "brandy", "sour", "french", "iba-unforgettable"]
+  },
+  {
+    "id": "gimlet",
+    "name": "Gimlet",
+    "template": "sour",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-peel",
+    "description": "Sharp and refreshing. Originally medicinal, now a staple gin sour.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.7,
+      "citrus": 0.7,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "sour", "british"]
+  },
+  {
+    "id": "pisco-sour",
+    "name": "Pisco Sour",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1920,
+      "place": "Lima, Peru",
+      "creator": "Victor Vaughen Morris"
+    },
+    "spec": [
+      { "ingredientId": "pisco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 0.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "angostura-bitters",
+    "description": "The national drink of Peru. Earthy brandy meets sharp lime and creamy texture.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.7,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.3,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.4,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "peruvian", "sour", "egg-white", "iba-contemporary"]
+  },
+  {
+    "id": "amaretto-sour",
+    "name": "Amaretto Sour",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2012,
+      "creator": "Jeffrey Morgenthaler"
+    },
+    "spec": [
+      { "ingredientId": "amaretto", "amount": 45, "unit": "ml" },
+      { "ingredientId": "bourbon", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "rich-simple-syrup", "amount": 5, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "The modern upgrade to a disco classic. Bourbon adds backbone to the nutty liqueur.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.1,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.3,
+      "nutty": 0.9,
+      "floral": 0.0
+    },
+    "tags": ["modern", "sour", "nutty", "egg-white"]
+  },
+  {
+    "id": "midori-sour",
+    "name": "Midori Sour",
+    "template": "sour",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "midori", "amount": 30, "unit": "ml" },
+      { "ingredientId": "vodka", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "cherry-maraschino",
+    "description": "Electric green melon cocktail. A polished version of the 80s icon.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.2,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["party", "disco-era", "fruity", "sour"]
+  },
+  {
+    "id": "kamikaze",
+    "name": "Kamikaze",
+    "template": "sour",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-peel",
+    "description": "A vodka margarita. Tart, biting, and efficient.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.7,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "vodka", "sour", "party"]
+  },
+  {
+    "id": "cosmopolitan",
+    "name": "Cosmopolitan",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1988,
+      "creator": "Toby Cecchini"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "cranberry-juice", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "orange-peel",
+    "description": "The quintessential 90s cocktail. Pink, tart, and surprisingly well-balanced when made correctly.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.5,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "vodka", "sour", "iba-contemporary"]
+  },
+  {
+    "id": "lemon-drop",
+    "name": "Lemon Drop",
+    "template": "sour",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "vodka", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "sugar-white",
+    "description": "Like the candy, but boozy. Sweet, tart, and very approachable.",
+    "flavorProfile": {
+      "sweet": 0.6,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.9,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "sour", "iba-contemporary"]
+  },
+  {
+    "id": "clover-club",
+    "name": "Clover Club",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1900,
+      "place": "Philadelphia, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "dry-vermouth", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "raspberry-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "raspberry-fresh",
+    "description": "A pre-prohibition classic. Gin and raspberries create a sophisticated, fruity sour.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.5,
+      "citrus": 0.4,
+      "fruity": 0.7,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.4,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "sour", "egg-white", "iba-unforgettable"]
+  },
+  {
+    "id": "aviation",
+    "name": "Aviation",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1916,
+      "place": "New York, USA",
+      "creator": "Hugo Ensslin"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "creme-de-violette", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "Sky blue and floral. A divisive but legendary classic that balances marzipan and violet.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.7,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.9
+    },
+    "tags": ["classic", "gin", "sour", "floral", "iba-unforgettable"]
+  },
+  {
+    "id": "last-word",
+    "name": "Last Word",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1915,
+      "place": "Detroit, USA"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A perfect equal-parts cocktail. Herbal, sharp, and complex.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.8,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.9,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.4
+    },
+    "tags": ["classic", "gin", "sour", "herbal", "equal-parts", "iba-unforgettable"]
+  },
+  {
+    "id": "paper-plane",
+    "name": "Paper Plane",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2008,
+      "place": "New York, USA",
+      "creator": "Sam Ross"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "aperol", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "amaro-nonino", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A modern masterpiece. Bittersweet, citrusy, and perfectly balanced.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.4,
+      "boozy": 0.4,
+      "botanical": 0.3,
+      "citrus": 0.6,
+      "fruity": 0.4,
+      "herbal": 0.4,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "whiskey", "sour", "bittersweet", "equal-parts", "iba-new-era"]
+  },
+  {
+    "id": "penicillin",
+    "name": "Penicillin",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2005,
+      "place": "New York, USA",
+      "creator": "Sam Ross"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "ginger-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "scotch-peated", "amount": 7.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "ginger-candy",
+    "description": "A spicy, smoky scotch sour that cures all ills.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.1,
+      "spicy": 0.7,
+      "smoky": 0.6,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["modern", "whiskey", "sour", "spicy", "smoky", "iba-new-era"]
+  },
+  {
+    "id": "gold-rush",
+    "name": "Gold Rush",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2001,
+      "place": "New York, USA",
+      "creator": "T.J. Siegal"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "A Whiskey Sour made with honey. Richer and more textured than the original.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.1,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "whiskey", "sour"]
+  },
+  {
+    "id": "bees-knees",
+    "name": "Bee's Knees",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1921,
+      "place": "Paris, France",
+      "creator": "Frank Meier"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A prohibition classic where honey masks the harshness of bathtub gin.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.4,
+      "botanical": 0.6,
+      "citrus": 0.6,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["classic", "gin", "sour", "iba-new-era"]
+  },
+  {
+    "id": "brown-derby",
+    "name": "Brown Derby",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "Los Angeles, USA"
+    },
+    "spec": [
+      { "ingredientId": "bourbon", "amount": 60, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "honey-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "grapefruit-peel",
+    "description": "Bourbon and grapefruit work surprisingly well together in this Hollywood classic.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.1,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "sour", "grapefruit"]
+  },
+  {
+    "id": "hemingway-daiquiri",
+    "name": "Hemingway Daiquiri",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "Havana, Cuba"
+    },
+    "spec": [
+      { "ingredientId": "rum-white", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-wheel",
+    "description": "Papa's favorite. Tart, complex, and double the rum.",
+    "flavorProfile": {
+      "sweet": 0.1,
+      "sour": 0.7,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.1
+    },
+    "tags": ["classic", "rum", "sour", "dry", "iba-contemporary"]
+  },
+  {
+    "id": "tommys-margarita",
+    "name": "Tommy's Margarita",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1990,
+      "place": "San Francisco, USA",
+      "creator": "Julio Bermejo"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lime-wheel",
+    "description": "The modern standard for premium tequila. Agave replaces orange liqueur for a cleaner taste.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.2,
+      "herbal": 0.3,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "tequila", "sour", "iba-new-era"]
+  },
+  {
+    "id": "corpse-reviver-2",
+    "name": "Corpse Reviver #2",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "London, UK",
+      "creator": "Harry Craddock"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lillet-blanc", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "absinthe", "amount": 1, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A hangover cure that bites back. A complex equal-parts sour with an anise finish.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.7,
+      "citrus": 0.6,
+      "fruity": 0.3,
+      "herbal": 0.4,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "sour", "equal-parts", "iba-unforgettable"]
+  },
+  {
+    "id": "white-lady",
+    "name": "White Lady",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1919,
+      "place": "London/Paris"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A Sidecar with gin. Smooth, citrusy, and elegant.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.7,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "sour", "egg-white", "iba-unforgettable"]
+  },
+  {
+    "id": "jack-rose",
+    "name": "Jack Rose",
+    "template": "sour",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "calvados", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "grenadine", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "An apple brandy sour pinked with pomegranate. Popular in the 1920s.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.6,
+      "fruity": 0.7,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.1
+    },
+    "tags": ["classic", "brandy", "sour"]
+  },
+  {
+    "id": "southside",
+    "name": "Southside",
+    "template": "sour",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "mint-fresh", "amount": 6, "unit": "leaf" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-fresh",
+    "description": "A Mojito, but with gin and served up. Fresh and green.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.4,
+      "botanical": 0.7,
+      "citrus": 0.7,
+      "fruity": 0.0,
+      "herbal": 0.6,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "sour", "herbal", "iba-new-era"]
+  },
+  {
+    "id": "naked-and-famous",
+    "name": "Naked and Famous",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2011,
+      "place": "New York, USA",
+      "creator": "Joaquin Simo"
+    },
+    "spec": [
+      { "ingredientId": "mezcal", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chartreuse-yellow", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "aperol", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lime-wheel",
+    "description": "The smoky cousin of the Last Word and Paper Plane.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.3,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.5,
+      "spicy": 0.1,
+      "smoky": 0.7,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "mezcal", "sour", "smoky", "equal-parts", "iba-new-era"]
+  },
+  {
+    "id": "final-ward",
+    "name": "Final Ward",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2007,
+      "place": "New York, USA",
+      "creator": "Phil Ward"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "cherry-maraschino",
+    "description": "A Whiskey Last Word. The rye adds spice that stands up to the Chartreuse.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.7,
+      "citrus": 0.5,
+      "fruity": 0.2,
+      "herbal": 0.8,
+      "spicy": 0.4,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.2,
+      "floral": 0.2
+    },
+    "tags": ["modern", "whiskey", "sour", "herbal", "equal-parts"]
+  },
+  {
+    "id": "army-and-navy",
+    "name": "Army & Navy",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1948,
+      "place": "USA",
+      "creator": "David Embury"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "dash" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A gin sour thickened with almonds. Creamy and aromatic.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.6,
+      "fruity": 0.0,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.7,
+      "floral": 0.2
+    },
+    "tags": ["classic", "gin", "sour", "nutty"]
+  },
+  {
+    "id": "fitzgerald",
+    "name": "Fitzgerald",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1990,
+      "place": "New York, USA",
+      "creator": "Dale DeGroff"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "A Gin Sour with bitters. Simple, effective, and delicious.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.4,
+      "botanical": 0.6,
+      "citrus": 0.7,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "gin", "sour"]
+  },
+  {
+    "id": "gin-sour",
+    "name": "Gin Sour",
+    "template": "sour",
+    "category": "classic",
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "The clean, botanical predecessor to the Whiskey Sour.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.7,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.8,
+      "citrus": 0.7,
+      "fruity": 0.0,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.3
+    },
+    "tags": ["classic", "gin", "sour", "egg-white"]
+  },
+  {
+    "id": "new-york-sour",
+    "name": "New York Sour",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1880,
+      "place": "Chicago/New York"
+    },
+    "spec": [
+      { "ingredientId": "rye-whiskey", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "red-wine-dry", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "lemon-peel",
+    "description": "A Whiskey Sour with a red wine float. Visually stunning and tannic.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.2,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.3,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "whiskey", "sour", "wine-float", "iba-new-era", "unlisted-ingredient"]
+  },
+  {
+    "id": "brandy-crusta",
+    "name": "Brandy Crusta",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1850,
+      "place": "New Orleans, USA",
+      "creator": "Joseph Santini"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 60, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 15, "unit": "ml" },
+      { "ingredientId": "maraschino-liqueur", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "sugar-white",
+    "description": "The grandfather of the Sidecar. Complex, sugared rim, and fancy garnish.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.1,
+      "floral": 0.2
+    },
+    "tags": ["classic", "brandy", "sour", "new-orleans", "iba-unforgettable"]
+  },
+  {
+    "id": "japanese-cocktail",
+    "name": "Japanese Cocktail",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1862,
+      "place": "New York, USA",
+      "creator": "Jerry Thomas"
+    },
+    "spec": [
+      { "ingredientId": "cognac", "amount": 60, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 2, "unit": "dash" }
+    ],
+    "technique": "stir",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Not Japanese, but named for the first Japanese diplomatic mission to the US. Nutty and rich.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.0,
+      "bitter": 0.2,
+      "boozy": 0.7,
+      "botanical": 0.0,
+      "citrus": 0.1,
+      "fruity": 0.4,
+      "herbal": 0.0,
+      "spicy": 0.2,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.6,
+      "floral": 0.1
+    },
+    "tags": ["classic", "brandy", "sour", "nutty"]
+  },
+  {
+    "id": "trinidad-sour",
+    "name": "Trinidad Sour",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2009,
+      "place": "New York, USA",
+      "creator": "Giuseppe Gonzalez"
+    },
+    "spec": [
+      { "ingredientId": "angostura-bitters", "amount": 45, "unit": "ml" },
+      { "ingredientId": "rye-whiskey", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "An insane amount of bitters makes this drink unforgettable. Deeply spicy, yet balanced.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.8,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.9,
+      "spicy": 0.9,
+      "smoky": 0.0,
+      "creamy": 0.1,
+      "nutty": 0.6,
+      "floral": 0.0
+    },
+    "tags": ["modern", "bitter", "sour", "iba-new-era"]
+  },
+  {
+    "id": "camerons-kick",
+    "name": "Cameron's Kick",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1930,
+      "place": "London, UK"
+    },
+    "spec": [
+      { "ingredientId": "scotch-blended", "amount": 30, "unit": "ml" },
+      { "ingredientId": "irish-whiskey", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orgeat", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "A rare mix of Scotch and Irish whiskey. Nutty and tart.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.5,
+      "fruity": 0.1,
+      "herbal": 0.1,
+      "spicy": 0.2,
+      "smoky": 0.2,
+      "creamy": 0.1,
+      "nutty": 0.6,
+      "floral": 0.1
+    },
+    "tags": ["classic", "whiskey", "sour", "nutty"]
+  },
+  {
+    "id": "breakfast-martini",
+    "name": "Breakfast Martini",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1996,
+      "place": "London, UK",
+      "creator": "Salvatore Calabrese"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 50, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "orange-marmalade", "amount": 10, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "toast",
+    "description": "Gin and marmalade. Bittersweet and textural.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.3,
+      "boozy": 0.4,
+      "botanical": 0.5,
+      "citrus": 0.7,
+      "fruity": 0.4,
+      "herbal": 0.1,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "gin", "sour", "unlisted-ingredient"]
+  },
+  {
+    "id": "jasmine",
+    "name": "Jasmine",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1990,
+      "creator": "Paul Harrington"
+    },
+    "spec": [
+      { "ingredientId": "gin-london-dry", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "cointreau", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "lemon-peel",
+    "description": "Tastes like grapefruit juice, but contains none. A bitter gin sour.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.6,
+      "bitter": 0.5,
+      "boozy": 0.5,
+      "botanical": 0.6,
+      "citrus": 0.6,
+      "fruity": 0.1,
+      "herbal": 0.3,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "gin", "sour", "bitter"]
+  },
+  {
+    "id": "pornstar-martini",
+    "name": "Pornstar Martini",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2002,
+      "place": "London, UK",
+      "creator": "Douglas Ankrah"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "passion-fruit-puree", "amount": 30, "unit": "ml" },
+      { "ingredientId": "vanilla-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "sparkling-wine", "amount": 30, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "passion-fruit",
+    "description": "The modern crowd-pleaser. Passion fruit and vanilla with a sidecar of bubbly.",
+    "flavorProfile": {
+      "sweet": 0.7,
+      "sour": 0.5,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.9,
+      "herbal": 0.0,
+      "spicy": 0.0,
+      "smoky": 0.0,
+      "creamy": 0.2,
+      "nutty": 0.0,
+      "floral": 0.4
+    },
+    "tags": ["modern", "vodka", "sour", "party", "iba-contemporary"]
+  },
+  {
+    "id": "espresso-martini",
+    "name": "Espresso Martini",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 1983,
+      "place": "London, UK",
+      "creator": "Dick Bradsell"
+    },
+    "spec": [
+      { "ingredientId": "vodka", "amount": 45, "unit": "ml" },
+      { "ingredientId": "coffee-espresso", "amount": 30, "unit": "ml" },
+      { "ingredientId": "coffee-liqueur", "amount": 20, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "coffee-bean",
+    "description": "Wake me up and fuck me up. The definitive coffee cocktail.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.1,
+      "bitter": 0.6,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.0,
+      "fruity": 0.0,
+      "herbal": 0.0,
+      "spicy": 0.1,
+      "smoky": 0.3,
+      "creamy": 0.3,
+      "nutty": 0.3,
+      "floral": 0.0
+    },
+    "tags": ["modern", "vodka", "sour", "coffee", "iba-contemporary"]
+  },
+  {
+    "id": "paloma",
+    "name": "Paloma",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "place": "Mexico"
+    },
+    "spec": [
+      { "ingredientId": "tequila-blanco", "amount": 50, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "grapefruit-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "soda-water", "amount": 60, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 5, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "grapefruit-peel",
+    "description": "Mexico's actual favorite drink. Tequila and grapefruit in a refreshing highball.",
+    "flavorProfile": {
+      "sweet": 0.3,
+      "sour": 0.5,
+      "bitter": 0.2,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.8,
+      "fruity": 0.3,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "mexican", "tequila", "sour", "iba-contemporary"]
+  },
+  {
+    "id": "el-diablo",
+    "name": "El Diablo",
+    "template": "sour",
+    "category": "classic",
+    "origin": {
+      "year": 1946,
+      "creator": "Trader Vic"
+    },
+    "spec": [
+      { "ingredientId": "tequila-reposado", "amount": 45, "unit": "ml" },
+      { "ingredientId": "creme-de-cassis", "amount": 15, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "ginger-beer", "amount": 90, "unit": "ml" }
+    ],
+    "technique": "build",
+    "glass": "highball",
+    "ice": "cubed",
+    "garnish": "lime-wheel",
+    "description": "Spicy ginger meets earthy tequila and sweet cassis.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.0,
+      "boozy": 0.3,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.6,
+      "herbal": 0.1,
+      "spicy": 0.6,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["classic", "tequila", "sour", "tiki"]
+  },
+  {
+    "id": "mezcal-sour",
+    "name": "Mezcal Sour",
+    "template": "sour",
+    "category": "modern",
+    "spec": [
+      { "ingredientId": "mezcal", "amount": 60, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 30, "unit": "ml" },
+      { "ingredientId": "agave-syrup", "amount": 15, "unit": "ml" },
+      { "ingredientId": "egg-white", "amount": 15, "unit": "ml" },
+      { "ingredientId": "angostura-bitters", "amount": 1, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "angostura-bitters",
+    "description": "Smoky, tart, and silken. A riff on the Pisco Sour using agave spirits.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.6,
+      "bitter": 0.1,
+      "boozy": 0.5,
+      "botanical": 0.0,
+      "citrus": 0.7,
+      "fruity": 0.1,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.8,
+      "creamy": 0.3,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "mezcal", "sour", "smoky", "egg-white"]
+  },
+  {
+    "id": "bitter-giuseppe",
+    "name": "Bitter Giuseppe",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2008,
+      "place": "Chicago, USA",
+      "creator": "Stephen Cole"
+    },
+    "spec": [
+      { "ingredientId": "cynar", "amount": 60, "unit": "ml" },
+      { "ingredientId": "sweet-vermouth", "amount": 30, "unit": "ml" },
+      { "ingredientId": "lemon-juice", "amount": 7.5, "unit": "ml" },
+      { "ingredientId": "orange-bitters", "amount": 2, "unit": "ml" }
+    ],
+    "technique": "stir",
+    "glass": "rocks",
+    "ice": "large-cube",
+    "garnish": "lemon-peel",
+    "description": "A low-ABV powerhouse. Artichoke amaro and vermouth cut with just a splash of lemon.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.2,
+      "bitter": 0.7,
+      "boozy": 0.2,
+      "botanical": 0.4,
+      "citrus": 0.2,
+      "fruity": 0.1,
+      "herbal": 0.8,
+      "spicy": 0.1,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["modern", "amaro", "sour", "low-abv", "bitter"]
+  },
+  {
+    "id": "industry-sour",
+    "name": "Industry Sour",
+    "template": "sour",
+    "category": "modern",
+    "origin": {
+      "year": 2011,
+      "place": "New York, USA",
+      "creator": "Ted Kilpatrick"
+    },
+    "spec": [
+      { "ingredientId": "fernet-branca", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "chartreuse-green", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 22.5, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "coupe",
+    "ice": "none",
+    "garnish": "mint-fresh",
+    "description": "A bartender's handshake. Intense bitterness meets intense herbal power.",
+    "flavorProfile": {
+      "sweet": 0.4,
+      "sour": 0.5,
+      "bitter": 0.9,
+      "boozy": 0.6,
+      "botanical": 0.0,
+      "citrus": 0.4,
+      "fruity": 0.0,
+      "herbal": 0.9,
+      "spicy": 0.5,
+      "smoky": 0.0,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.2
+    },
+    "tags": ["modern", "amaro", "sour", "bitter", "equal-parts"]
+  },
+  {
+    "id": "jungle-bird",
+    "name": "Jungle Bird",
+    "template": "sour",
+    "category": "tiki",
+    "origin": {
+      "year": 1978,
+      "place": "Kuala Lumpur, Malaysia"
+    },
+    "spec": [
+      { "ingredientId": "rum-dark", "amount": 45, "unit": "ml" },
+      { "ingredientId": "campari", "amount": 22.5, "unit": "ml" },
+      { "ingredientId": "pineapple-juice", "amount": 45, "unit": "ml" },
+      { "ingredientId": "lime-juice", "amount": 15, "unit": "ml" },
+      { "ingredientId": "simple-syrup", "amount": 15, "unit": "ml" }
+    ],
+    "technique": "shake",
+    "glass": "rocks",
+    "ice": "cubed",
+    "garnish": "pineapple-wedge",
+    "description": "A tiki drink for people who like Negronis. Bitter Campari cuts through the rich fruit.",
+    "flavorProfile": {
+      "sweet": 0.5,
+      "sour": 0.4,
+      "bitter": 0.5,
+      "boozy": 0.4,
+      "botanical": 0.0,
+      "citrus": 0.3,
+      "fruity": 0.6,
+      "herbal": 0.2,
+      "spicy": 0.1,
+      "smoky": 0.1,
+      "creamy": 0.0,
+      "nutty": 0.0,
+      "floral": 0.0
+    },
+    "tags": ["tiki", "rum", "sour", "bitter"]
+  }
+]
